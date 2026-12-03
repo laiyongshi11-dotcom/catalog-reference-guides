@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [CuratedBagIndex](https://curatedbagindex.com).
 
 - **Domain**: `curatedbagindex.com`
-- **Total Published Notes**: 5
-- **Last Updated (CST)**: `2026-12-04T04:32:09+08:00`
+- **Total Published Notes**: 6
+- **Last Updated (CST)**: `2026-12-04T04:32:12+08:00`
 
 ## Published Reference Notes
 
@@ -15,3 +15,4 @@ Curated reference summaries and comparison notes for [CuratedBagIndex](https://c
 | `guides` | How to check bag photos before asking about a model | [`guides/how-to-check-bag-photos.md`](./guides/how-to-check-bag-photos.md) | [https://curatedbagindex.com/guides/how-to-check-bag-photos/](https://curatedbagindex.com/guides/how-to-check-bag-photos/) |
 | `compare` | Chanel 22 Medium vs CarryAll East West M2A916 | [`compare/chanel-22-bag-medium-vs-lv-carryall-east-west-m2a916.md`](./compare/chanel-22-bag-medium-vs-lv-carryall-east-west-m2a916.md) | [https://curatedbagindex.com/compare/chanel-22-bag-medium-vs-lv-carryall-east-west-m2a916/](https://curatedbagindex.com/compare/chanel-22-bag-medium-vs-lv-carryall-east-west-m2a916/) |
 | `compare` | Chanel 22 Medium vs Neverfull Inside Out MM | [`compare/chanel-22-bag-medium-vs-lv-neverfull-inside-out-mm.md`](./compare/chanel-22-bag-medium-vs-lv-neverfull-inside-out-mm.md) | [https://curatedbagindex.com/compare/chanel-22-bag-medium-vs-lv-neverfull-inside-out-mm/](https://curatedbagindex.com/compare/chanel-22-bag-medium-vs-lv-neverfull-inside-out-mm/) |
+| `compare` | Chanel 22 Mini Handbag AS3980 vs Chanel 22 Medium | [`compare/chanel-22-mini-as3980-vs-chanel-22-bag-medium.md`](./compare/chanel-22-mini-as3980-vs-chanel-22-bag-medium.md) | [https://curatedbagindex.com/compare/chanel-22-mini-as3980-vs-chanel-22-bag-medium/](https://curatedbagindex.com/compare/chanel-22-mini-as3980-vs-chanel-22-bag-medium/) |
