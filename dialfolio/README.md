@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [DialFolio](https://dialfolio.com).
 
 - **Domain**: `dialfolio.com`
-- **Total Published Notes**: 5
-- **Last Updated (CST)**: `2026-12-04T04:31:58+08:00`
+- **Total Published Notes**: 6
+- **Last Updated (CST)**: `2026-12-04T04:32:01+08:00`
 
 ## Published Reference Notes
 
@@ -12,6 +12,7 @@ Curated reference summaries and comparison notes for [DialFolio](https://dialfol
 | --- | --- | --- | --- |
 | `guides` | Daytona or Submariner: choosing between a chronograph and a dive watch | [`guides/daytona-or-submariner.md`](./guides/daytona-or-submariner.md) | [https://dialfolio.com/guides/daytona-or-submariner/](https://dialfolio.com/guides/daytona-or-submariner/) |
 | `guides` | How to read a 24-hour GMT bezel | [`guides/how-to-read-a-gmt-bezel.md`](./guides/how-to-read-a-gmt-bezel.md) | [https://dialfolio.com/guides/how-to-read-a-gmt-bezel/](https://dialfolio.com/guides/how-to-read-a-gmt-bezel/) |
+| `guides` | Three-link vs five-link watch bracelets: pattern, articulation and fit | [`guides/oyster-or-five-link-bracelets.md`](./guides/oyster-or-five-link-bracelets.md) | [https://dialfolio.com/guides/oyster-or-five-link-bracelets/](https://dialfolio.com/guides/oyster-or-five-link-bracelets/) |
 | `guides` | The photographs to ask for before you pay for a watch | [`guides/photographs-to-ask-for.md`](./guides/photographs-to-ask-for.md) | [https://dialfolio.com/guides/photographs-to-ask-for/](https://dialfolio.com/guides/photographs-to-ask-for/) |
 | `guides` | Royal Oak, Nautilus or Overseas: telling three integrated-bracelet designs apart | [`guides/royal-oak-nautilus-or-overseas.md`](./guides/royal-oak-nautilus-or-overseas.md) | [https://dialfolio.com/guides/royal-oak-nautilus-or-overseas/](https://dialfolio.com/guides/royal-oak-nautilus-or-overseas/) |
 | `guides` | Submariner Date or No-Date: what the date window actually changes | [`guides/submariner-date-or-no-date.md`](./guides/submariner-date-or-no-date.md) | [https://dialfolio.com/guides/submariner-date-or-no-date/](https://dialfolio.com/guides/submariner-date-or-no-date/) |
