@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [TheBeltIndex](https://thebeltindex.com).
 
 - **Domain**: `thebeltindex.com`
-- **Total Published Notes**: 7
-- **Last Updated (CST)**: `2026-12-05T04:36:43+08:00`
+- **Total Published Notes**: 8
+- **Last Updated (CST)**: `2026-12-05T04:36:45+08:00`
 
 ## Published Reference Notes
 
@@ -17,3 +17,4 @@ Curated reference summaries and comparison notes for [TheBeltIndex](https://theb
 | `compare` | Chanel Twisted Oval Pin Buckle 30 mm vs Louis Vuitton Shadow Reversible 30 mm | [`compare/chanel-oval-pin-30mm-vs-lv-shadow-reversible-30mm.md`](./compare/chanel-oval-pin-30mm-vs-lv-shadow-reversible-30mm.md) | [https://thebeltindex.com/compare/chanel-oval-pin-30mm-vs-lv-shadow-reversible-30mm/](https://thebeltindex.com/compare/chanel-oval-pin-30mm-vs-lv-shadow-reversible-30mm/) |
 | `compare` | Ferragamo Gancini Reversible 35 mm vs Montblanc Horseshoe Reversible 35 mm | [`compare/ferragamo-gancini-reversible-35mm-vs-montblanc-horseshoe-reversible-35mm.md`](./compare/ferragamo-gancini-reversible-35mm-vs-montblanc-horseshoe-reversible-35mm.md) | [https://thebeltindex.com/compare/ferragamo-gancini-reversible-35mm-vs-montblanc-horseshoe-reversible-35mm/](https://thebeltindex.com/compare/ferragamo-gancini-reversible-35mm-vs-montblanc-horseshoe-reversible-35mm/) |
 | `compare` | Ferragamo Slim Pin Buckle Reversible 25 mm vs Ferragamo Gancini Reversible 35 mm | [`compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm.md`](./compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm.md) | [https://thebeltindex.com/compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm/](https://thebeltindex.com/compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm/) |
+| `compare` | Gucci Suede Double G 35 mm vs Gucci Square Double G Reversible 40 mm | [`compare/gucci-suede-double-g-35mm-vs-gucci-double-g-reversible-40mm.md`](./compare/gucci-suede-double-g-35mm-vs-gucci-double-g-reversible-40mm.md) | [https://thebeltindex.com/compare/gucci-suede-double-g-35mm-vs-gucci-double-g-reversible-40mm/](https://thebeltindex.com/compare/gucci-suede-double-g-35mm-vs-gucci-double-g-reversible-40mm/) |
