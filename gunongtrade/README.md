@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [GunongTrade](https://gunongtrade.com).
 
 - **Domain**: `gunongtrade.com`
-- **Total Published Notes**: 7
-- **Last Updated (CST)**: `2026-12-05T04:31:18+08:00`
+- **Total Published Notes**: 8
+- **Last Updated (CST)**: `2026-12-05T04:31:21+08:00`
 
 ## Published Reference Notes
 
@@ -17,3 +17,4 @@ Curated reference summaries and comparison notes for [GunongTrade](https://gunon
 | `compare` | Bottega Veneta Mini Jodie vs Small (Teen): size, handle drop and fit | [`compare/bv-jodie-mini-vs-small.md`](./compare/bv-jodie-mini-vs-small.md) | [https://gunongtrade.com/compare/bv-jodie-mini-vs-small/](https://gunongtrade.com/compare/bv-jodie-mini-vs-small/) |
 | `compare` | Celine Teen vs Classique Triomphe: size, strap drop and fit | [`compare/celine-teen-vs-classique-triomphe.md`](./compare/celine-teen-vs-classique-triomphe.md) | [https://gunongtrade.com/compare/celine-teen-vs-classique-triomphe/](https://gunongtrade.com/compare/celine-teen-vs-classique-triomphe/) |
 | `compare` | Chanel Classic Flap medium vs jumbo: size and capacity | [`compare/chanel-classic-flap-medium-vs-jumbo.md`](./compare/chanel-classic-flap-medium-vs-jumbo.md) | [https://gunongtrade.com/compare/chanel-classic-flap-medium-vs-jumbo/](https://gunongtrade.com/compare/chanel-classic-flap-medium-vs-jumbo/) |
+| `compare` | Chanel Classic Flap small vs medium: sizes and capacity | [`compare/chanel-classic-flap-small-vs-medium.md`](./compare/chanel-classic-flap-small-vs-medium.md) | [https://gunongtrade.com/compare/chanel-classic-flap-small-vs-medium/](https://gunongtrade.com/compare/chanel-classic-flap-small-vs-medium/) |
