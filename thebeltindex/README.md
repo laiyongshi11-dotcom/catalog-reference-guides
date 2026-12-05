@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [TheBeltIndex](https://thebeltindex.com).
 
 - **Domain**: `thebeltindex.com`
-- **Total Published Notes**: 9
-- **Last Updated (CST)**: `2026-12-06T04:32:44+08:00`
+- **Total Published Notes**: 10
+- **Last Updated (CST)**: `2026-12-06T04:32:47+08:00`
 
 ## Published Reference Notes
 
@@ -19,3 +19,4 @@ Curated reference summaries and comparison notes for [TheBeltIndex](https://theb
 | `compare` | Ferragamo Gancini Reversible 35 mm vs Montblanc Horseshoe Reversible 35 mm | [`compare/ferragamo-gancini-reversible-35mm-vs-montblanc-horseshoe-reversible-35mm.md`](./compare/ferragamo-gancini-reversible-35mm-vs-montblanc-horseshoe-reversible-35mm.md) | [https://thebeltindex.com/compare/ferragamo-gancini-reversible-35mm-vs-montblanc-horseshoe-reversible-35mm/](https://thebeltindex.com/compare/ferragamo-gancini-reversible-35mm-vs-montblanc-horseshoe-reversible-35mm/) |
 | `compare` | Ferragamo Slim Pin Buckle Reversible 25 mm vs Ferragamo Gancini Reversible 35 mm | [`compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm.md`](./compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm.md) | [https://thebeltindex.com/compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm/](https://thebeltindex.com/compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm/) |
 | `compare` | Gucci Suede Double G 35 mm vs Gucci Square Double G Reversible 40 mm | [`compare/gucci-suede-double-g-35mm-vs-gucci-double-g-reversible-40mm.md`](./compare/gucci-suede-double-g-35mm-vs-gucci-double-g-reversible-40mm.md) | [https://thebeltindex.com/compare/gucci-suede-double-g-35mm-vs-gucci-double-g-reversible-40mm/](https://thebeltindex.com/compare/gucci-suede-double-g-35mm-vs-gucci-double-g-reversible-40mm/) |
+| `compare` | Hermès Open-Outline H Reversible 25 mm vs Ferragamo Slim Pin Buckle Reversible 25 mm | [`compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm.md`](./compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm.md) | [https://thebeltindex.com/compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm/](https://thebeltindex.com/compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm/) |
