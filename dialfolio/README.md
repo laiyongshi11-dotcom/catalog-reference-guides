@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [DialFolio](https://dialfolio.com).
 
 - **Domain**: `dialfolio.com`
-- **Total Published Notes**: 9
-- **Last Updated (CST)**: `2026-12-06T04:31:44+08:00`
+- **Total Published Notes**: 10
+- **Last Updated (CST)**: `2026-12-06T04:31:47+08:00`
 
 ## Published Reference Notes
 
@@ -19,3 +19,4 @@ Curated reference summaries and comparison notes for [DialFolio](https://dialfol
 | `guides` | Submariner Date or No-Date: what the date window actually changes | [`guides/submariner-date-or-no-date.md`](./guides/submariner-date-or-no-date.md) | [https://dialfolio.com/guides/submariner-date-or-no-date/](https://dialfolio.com/guides/submariner-date-or-no-date/) |
 | `guides` | Watch case size guide: 36 mm vs 40 mm vs 41 mm vs 44 mm | [`guides/watch-case-size-and-lug-to-lug-guide.md`](./guides/watch-case-size-and-lug-to-lug-guide.md) | [https://dialfolio.com/guides/watch-case-size-and-lug-to-lug-guide/](https://dialfolio.com/guides/watch-case-size-and-lug-to-lug-guide/) |
 | `compare` | Audemars Piguet Royal Oak 15500ST vs Vacheron Constantin Overseas 4500V | [`compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v.md`](./compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v.md) | [https://dialfolio.com/compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v/](https://dialfolio.com/compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v/) |
+| `compare` | IWC Ingenieur 40 IW328903 vs Royal Oak 15500ST | [`compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st.md`](./compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st.md) | [https://dialfolio.com/compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st/](https://dialfolio.com/compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st/) |
