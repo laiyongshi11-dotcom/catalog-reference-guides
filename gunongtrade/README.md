@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [GunongTrade](https://gunongtrade.com).
 
 - **Domain**: `gunongtrade.com`
-- **Total Published Notes**: 9
-- **Last Updated (CST)**: `2026-12-06T04:31:27+08:00`
+- **Total Published Notes**: 10
+- **Last Updated (CST)**: `2026-12-06T04:31:29+08:00`
 
 ## Published Reference Notes
 
@@ -19,3 +19,4 @@ Curated reference summaries and comparison notes for [GunongTrade](https://gunon
 | `compare` | Celine Teen vs Classique Triomphe: size, strap drop and fit | [`compare/celine-teen-vs-classique-triomphe.md`](./compare/celine-teen-vs-classique-triomphe.md) | [https://gunongtrade.com/compare/celine-teen-vs-classique-triomphe/](https://gunongtrade.com/compare/celine-teen-vs-classique-triomphe/) |
 | `compare` | Chanel Classic Flap medium vs jumbo: size and capacity | [`compare/chanel-classic-flap-medium-vs-jumbo.md`](./compare/chanel-classic-flap-medium-vs-jumbo.md) | [https://gunongtrade.com/compare/chanel-classic-flap-medium-vs-jumbo/](https://gunongtrade.com/compare/chanel-classic-flap-medium-vs-jumbo/) |
 | `compare` | Chanel Classic Flap small vs medium: sizes and capacity | [`compare/chanel-classic-flap-small-vs-medium.md`](./compare/chanel-classic-flap-small-vs-medium.md) | [https://gunongtrade.com/compare/chanel-classic-flap-small-vs-medium/](https://gunongtrade.com/compare/chanel-classic-flap-small-vs-medium/) |
+| `compare` | Lady Dior medium vs large: size, capacity and which to carry | [`compare/dior-lady-dior-medium-vs-large.md`](./compare/dior-lady-dior-medium-vs-large.md) | [https://gunongtrade.com/compare/dior-lady-dior-medium-vs-large/](https://gunongtrade.com/compare/dior-lady-dior-medium-vs-large/) |
