@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [CuratedBagIndex](https://curatedbagindex.com).
 
 - **Domain**: `curatedbagindex.com`
-- **Total Published Notes**: 8
-- **Last Updated (CST)**: `2026-12-05T04:36:27+08:00`
+- **Total Published Notes**: 9
+- **Last Updated (CST)**: `2026-12-06T04:32:28+08:00`
 
 ## Published Reference Notes
 
@@ -14,6 +14,7 @@ Curated reference summaries and comparison notes for [CuratedBagIndex](https://c
 | `guides` | Backpack, briefcase and weekender bag sizes compared: 13–16" laptop, commute and cabin carry | [`guides/designer-backpack-briefcase-and-weekender-sizes.md`](./guides/designer-backpack-briefcase-and-weekender-sizes.md) | [https://curatedbagindex.com/guides/designer-backpack-briefcase-and-weekender-sizes/](https://curatedbagindex.com/guides/designer-backpack-briefcase-and-weekender-sizes/) |
 | `guides` | How to check bag photos before asking about a model | [`guides/how-to-check-bag-photos.md`](./guides/how-to-check-bag-photos.md) | [https://curatedbagindex.com/guides/how-to-check-bag-photos/](https://curatedbagindex.com/guides/how-to-check-bag-photos/) |
 | `guides` | How to compare bag sizes before you inquire | [`guides/how-to-compare-bag-sizes.md`](./guides/how-to-compare-bag-sizes.md) | [https://curatedbagindex.com/guides/how-to-compare-bag-sizes/](https://curatedbagindex.com/guides/how-to-compare-bag-sizes/) |
+| `guides` | Large tote, hobo and travel bag sizes compared: 30 cm to 46 cm (laptop, tablet & overnight fit) | [`guides/large-tote-hobo-and-travel-bag-sizes.md`](./guides/large-tote-hobo-and-travel-bag-sizes.md) | [https://curatedbagindex.com/guides/large-tote-hobo-and-travel-bag-sizes/](https://curatedbagindex.com/guides/large-tote-hobo-and-travel-bag-sizes/) |
 | `compare` | Chanel 22 Medium vs CarryAll East West M2A916 | [`compare/chanel-22-bag-medium-vs-lv-carryall-east-west-m2a916.md`](./compare/chanel-22-bag-medium-vs-lv-carryall-east-west-m2a916.md) | [https://curatedbagindex.com/compare/chanel-22-bag-medium-vs-lv-carryall-east-west-m2a916/](https://curatedbagindex.com/compare/chanel-22-bag-medium-vs-lv-carryall-east-west-m2a916/) |
 | `compare` | Chanel 22 Medium vs Neverfull Inside Out MM | [`compare/chanel-22-bag-medium-vs-lv-neverfull-inside-out-mm.md`](./compare/chanel-22-bag-medium-vs-lv-neverfull-inside-out-mm.md) | [https://curatedbagindex.com/compare/chanel-22-bag-medium-vs-lv-neverfull-inside-out-mm/](https://curatedbagindex.com/compare/chanel-22-bag-medium-vs-lv-neverfull-inside-out-mm/) |
 | `compare` | Chanel 22 Mini Handbag AS3980 vs Chanel 22 Medium | [`compare/chanel-22-mini-as3980-vs-chanel-22-bag-medium.md`](./compare/chanel-22-mini-as3980-vs-chanel-22-bag-medium.md) | [https://curatedbagindex.com/compare/chanel-22-mini-as3980-vs-chanel-22-bag-medium/](https://curatedbagindex.com/compare/chanel-22-mini-as3980-vs-chanel-22-bag-medium/) |
