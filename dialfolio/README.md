@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [DialFolio](https://dialfolio.com).
 
 - **Domain**: `dialfolio.com`
-- **Total Published Notes**: 11
-- **Last Updated (CST)**: `2026-12-07T04:31:47+08:00`
+- **Total Published Notes**: 12
+- **Last Updated (CST)**: `2026-12-07T04:31:50+08:00`
 
 ## Published Reference Notes
 
@@ -21,3 +21,4 @@ Curated reference summaries and comparison notes for [DialFolio](https://dialfol
 | `compare` | Audemars Piguet Royal Oak 15500ST vs Vacheron Constantin Overseas 4500V | [`compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v.md`](./compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v.md) | [https://dialfolio.com/compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v/](https://dialfolio.com/compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v/) |
 | `compare` | IWC Ingenieur 40 IW328903 vs Royal Oak 15500ST | [`compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st.md`](./compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st.md) | [https://dialfolio.com/compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st/](https://dialfolio.com/compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st/) |
 | `compare` | Omega Speedmaster Racing 40 vs Tudor Black Bay Chrono 41 | [`compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41.md`](./compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41.md) | [https://dialfolio.com/compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41/](https://dialfolio.com/compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41/) |
+| `compare` | Patek Philippe Nautilus 5726A vs Aquanaut 5168G | [`compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g.md`](./compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g.md) | [https://dialfolio.com/compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g/](https://dialfolio.com/compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g/) |
