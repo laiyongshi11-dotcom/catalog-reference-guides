@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [TheBeltIndex](https://thebeltindex.com).
 
 - **Domain**: `thebeltindex.com`
-- **Total Published Notes**: 11
-- **Last Updated (CST)**: `2026-12-07T04:32:49+08:00`
+- **Total Published Notes**: 12
+- **Last Updated (CST)**: `2026-12-07T04:32:52+08:00`
 
 ## Published Reference Notes
 
@@ -21,3 +21,4 @@ Curated reference summaries and comparison notes for [TheBeltIndex](https://theb
 | `compare` | Ferragamo Slim Pin Buckle Reversible 25 mm vs Ferragamo Gancini Reversible 35 mm | [`compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm.md`](./compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm.md) | [https://thebeltindex.com/compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm/](https://thebeltindex.com/compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm/) |
 | `compare` | Gucci Suede Double G 35 mm vs Gucci Square Double G Reversible 40 mm | [`compare/gucci-suede-double-g-35mm-vs-gucci-double-g-reversible-40mm.md`](./compare/gucci-suede-double-g-35mm-vs-gucci-double-g-reversible-40mm.md) | [https://thebeltindex.com/compare/gucci-suede-double-g-35mm-vs-gucci-double-g-reversible-40mm/](https://thebeltindex.com/compare/gucci-suede-double-g-35mm-vs-gucci-double-g-reversible-40mm/) |
 | `compare` | Hermès Open-Outline H Reversible 25 mm vs Ferragamo Slim Pin Buckle Reversible 25 mm | [`compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm.md`](./compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm.md) | [https://thebeltindex.com/compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm/](https://thebeltindex.com/compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm/) |
+| `compare` | Hermès H Buckle Reversible 32 mm vs Hermès H Buckle Reversible 38 mm | [`compare/hermes-h-reversible-32mm-vs-hermes-h-reversible-38mm.md`](./compare/hermes-h-reversible-32mm-vs-hermes-h-reversible-38mm.md) | [https://thebeltindex.com/compare/hermes-h-reversible-32mm-vs-hermes-h-reversible-38mm/](https://thebeltindex.com/compare/hermes-h-reversible-32mm-vs-hermes-h-reversible-38mm/) |
