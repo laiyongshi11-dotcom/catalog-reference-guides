@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [GunongTrade](https://gunongtrade.com).
 
 - **Domain**: `gunongtrade.com`
-- **Total Published Notes**: 13
-- **Last Updated (CST)**: `2026-12-08T04:31:53+08:00`
+- **Total Published Notes**: 14
+- **Last Updated (CST)**: `2026-12-08T04:31:56+08:00`
 
 ## Published Reference Notes
 
@@ -20,6 +20,7 @@ Curated reference summaries and comparison notes for [GunongTrade](https://gunon
 | `compare` | Bottega Veneta Mini Jodie vs Small (Teen): size, handle drop and fit | [`compare/bv-jodie-mini-vs-small.md`](./compare/bv-jodie-mini-vs-small.md) | [https://gunongtrade.com/compare/bv-jodie-mini-vs-small/](https://gunongtrade.com/compare/bv-jodie-mini-vs-small/) |
 | `compare` | Celine Teen vs Classique Triomphe: size, strap drop and fit | [`compare/celine-teen-vs-classique-triomphe.md`](./compare/celine-teen-vs-classique-triomphe.md) | [https://gunongtrade.com/compare/celine-teen-vs-classique-triomphe/](https://gunongtrade.com/compare/celine-teen-vs-classique-triomphe/) |
 | `compare` | Chanel Classic Flap medium vs jumbo: size and capacity | [`compare/chanel-classic-flap-medium-vs-jumbo.md`](./compare/chanel-classic-flap-medium-vs-jumbo.md) | [https://gunongtrade.com/compare/chanel-classic-flap-medium-vs-jumbo/](https://gunongtrade.com/compare/chanel-classic-flap-medium-vs-jumbo/) |
+| `compare` | Chanel Classic Flap Mini vs Small: dimensions, chain drop and carry | [`compare/chanel-classic-flap-mini-vs-small.md`](./compare/chanel-classic-flap-mini-vs-small.md) | [https://gunongtrade.com/compare/chanel-classic-flap-mini-vs-small/](https://gunongtrade.com/compare/chanel-classic-flap-mini-vs-small/) |
 | `compare` | Chanel Classic Flap small vs medium: sizes and capacity | [`compare/chanel-classic-flap-small-vs-medium.md`](./compare/chanel-classic-flap-small-vs-medium.md) | [https://gunongtrade.com/compare/chanel-classic-flap-small-vs-medium/](https://gunongtrade.com/compare/chanel-classic-flap-small-vs-medium/) |
 | `compare` | Lady Dior medium vs large: size, capacity and which to carry | [`compare/dior-lady-dior-medium-vs-large.md`](./compare/dior-lady-dior-medium-vs-large.md) | [https://gunongtrade.com/compare/dior-lady-dior-medium-vs-large/](https://gunongtrade.com/compare/dior-lady-dior-medium-vs-large/) |
 | `compare` | Lady Dior Small vs Medium: four-grid vs five-grid size, depth and fit | [`compare/dior-lady-dior-small-vs-medium.md`](./compare/dior-lady-dior-small-vs-medium.md) | [https://gunongtrade.com/compare/dior-lady-dior-small-vs-medium/](https://gunongtrade.com/compare/dior-lady-dior-small-vs-medium/) |
