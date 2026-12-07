@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [DialFolio](https://dialfolio.com).
 
 - **Domain**: `dialfolio.com`
-- **Total Published Notes**: 13
-- **Last Updated (CST)**: `2026-12-08T04:32:11+08:00`
+- **Total Published Notes**: 14
+- **Last Updated (CST)**: `2026-12-08T04:32:14+08:00`
 
 ## Published Reference Notes
 
@@ -23,3 +23,4 @@ Curated reference summaries and comparison notes for [DialFolio](https://dialfol
 | `compare` | Omega Speedmaster Racing 40 vs Tudor Black Bay Chrono 41 | [`compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41.md`](./compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41.md) | [https://dialfolio.com/compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41/](https://dialfolio.com/compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41/) |
 | `compare` | Patek Philippe Nautilus 5726A vs Aquanaut 5168G | [`compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g.md`](./compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g.md) | [https://dialfolio.com/compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g/](https://dialfolio.com/compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g/) |
 | `compare` | Rolex Daytona 126500LN vs Submariner 124060 | [`compare/rolex-daytona-126500ln-vs-submariner-124060.md`](./compare/rolex-daytona-126500ln-vs-submariner-124060.md) | [https://dialfolio.com/compare/rolex-daytona-126500ln-vs-submariner-124060/](https://dialfolio.com/compare/rolex-daytona-126500ln-vs-submariner-124060/) |
+| `compare` | Rolex GMT-Master II 126710BLRO vs Tudor Black Bay GMT 79830RB | [`compare/rolex-gmt-master-ii-126710blro-vs-tudor-black-bay-gmt.md`](./compare/rolex-gmt-master-ii-126710blro-vs-tudor-black-bay-gmt.md) | [https://dialfolio.com/compare/rolex-gmt-master-ii-126710blro-vs-tudor-black-bay-gmt/](https://dialfolio.com/compare/rolex-gmt-master-ii-126710blro-vs-tudor-black-bay-gmt/) |
