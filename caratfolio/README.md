@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [CaratFolio](https://caratfolio.org).
 
 - **Domain**: `caratfolio.org`
-- **Total Published Notes**: 6
-- **Last Updated (CST)**: `2026-12-07T04:33:10+08:00`
+- **Total Published Notes**: 7
+- **Last Updated (CST)**: `2026-12-08T04:33:34+08:00`
 
 ## Published Reference Notes
 
@@ -16,3 +16,4 @@ Curated reference summaries and comparison notes for [CaratFolio](https://caratf
 | `guides` | How to Measure Wrist Circumference & Ring Inner Diameter | [`guides/how-to-measure-wrist-and-ring-size.md`](./guides/how-to-measure-wrist-and-ring-size.md) | [https://caratfolio.org/guides/how-to-measure-wrist-and-ring-size/](https://caratfolio.org/guides/how-to-measure-wrist-and-ring-size/) |
 | `guides` | Necklace Chain Length & Layering Guide: 40, 42, 45 or 50 cm? | [`guides/necklace-chain-length-guide.md`](./guides/necklace-chain-length-guide.md) | [https://caratfolio.org/guides/necklace-chain-length-guide/](https://caratfolio.org/guides/necklace-chain-length-guide/) |
 | `guides` | Rigid Bangle vs Spring Bracelet vs Chain Bracelet: Wrist Fit & Clasp Guide | [`guides/rigid-bangle-vs-spring-bracelet-vs-chain-guide.md`](./guides/rigid-bangle-vs-spring-bracelet-vs-chain-guide.md) | [https://caratfolio.org/guides/rigid-bangle-vs-spring-bracelet-vs-chain-guide/](https://caratfolio.org/guides/rigid-bangle-vs-spring-bracelet-vs-chain-guide/) |
+| `compare` | Boucheron Plume de Paon Pavé Feather Station Necklace vs Van Cleef & Arpels Vintage Alhambra Grey Mother-of-Pearl Pendant Necklace | [`compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace.md`](./compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace.md) | [https://caratfolio.org/compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace/](https://caratfolio.org/compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace/) |
