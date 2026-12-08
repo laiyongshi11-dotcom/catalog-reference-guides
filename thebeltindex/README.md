@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [TheBeltIndex](https://thebeltindex.com).
 
 - **Domain**: `thebeltindex.com`
-- **Total Published Notes**: 15
-- **Last Updated (CST)**: `2026-12-09T04:33:19+08:00`
+- **Total Published Notes**: 16
+- **Last Updated (CST)**: `2026-12-09T04:33:22+08:00`
 
 ## Published Reference Notes
 
@@ -25,3 +25,4 @@ Curated reference summaries and comparison notes for [TheBeltIndex](https://theb
 | `compare` | Hermès Open-Outline H Reversible 25 mm vs Ferragamo Slim Pin Buckle Reversible 25 mm | [`compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm.md`](./compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm.md) | [https://thebeltindex.com/compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm/](https://thebeltindex.com/compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm/) |
 | `compare` | Hermès H Buckle Reversible 32 mm vs Hermès H Buckle Reversible 38 mm | [`compare/hermes-h-reversible-32mm-vs-hermes-h-reversible-38mm.md`](./compare/hermes-h-reversible-32mm-vs-hermes-h-reversible-38mm.md) | [https://thebeltindex.com/compare/hermes-h-reversible-32mm-vs-hermes-h-reversible-38mm/](https://thebeltindex.com/compare/hermes-h-reversible-32mm-vs-hermes-h-reversible-38mm/) |
 | `compare` | Hermès H Buckle Reversible 32 mm vs Louis Vuitton Slender Reversible 35 mm | [`compare/hermes-h-reversible-32mm-vs-lv-slender-reversible-35mm.md`](./compare/hermes-h-reversible-32mm-vs-lv-slender-reversible-35mm.md) | [https://thebeltindex.com/compare/hermes-h-reversible-32mm-vs-lv-slender-reversible-35mm/](https://thebeltindex.com/compare/hermes-h-reversible-32mm-vs-lv-slender-reversible-35mm/) |
+| `compare` | Hermès Kelly Turnlock Slim 18 mm vs Louis Vuitton LV Bloom Reversible 20 mm | [`compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm.md`](./compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm.md) | [https://thebeltindex.com/compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm/](https://thebeltindex.com/compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm/) |
