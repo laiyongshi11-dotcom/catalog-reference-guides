@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [TheBeltIndex](https://thebeltindex.com).
 
 - **Domain**: `thebeltindex.com`
-- **Total Published Notes**: 14
-- **Last Updated (CST)**: `2026-12-08T04:33:16+08:00`
+- **Total Published Notes**: 15
+- **Last Updated (CST)**: `2026-12-09T04:33:19+08:00`
 
 ## Published Reference Notes
 
@@ -13,6 +13,7 @@ Curated reference summaries and comparison notes for [TheBeltIndex](https://theb
 | `guides` | Belt Buckle Types & Trouser Loop Fit: Pin vs. Plaque Hardware | [`guides/belt-buckle-types-and-loop-fit.md`](./guides/belt-buckle-types-and-loop-fit.md) | [https://thebeltindex.com/guides/belt-buckle-types-and-loop-fit/](https://thebeltindex.com/guides/belt-buckle-types-and-loop-fit/) |
 | `guides` | Belt Materials & Hardware Care: Calfskin, Coated Canvas & Suede | [`guides/belt-materials-and-hardware-care.md`](./guides/belt-materials-and-hardware-care.md) | [https://thebeltindex.com/guides/belt-materials-and-hardware-care/](https://thebeltindex.com/guides/belt-materials-and-hardware-care/) |
 | `guides` | Belt Width Guide: 20, 24, 30, 35, 38 or 40 mm? | [`guides/belt-width-guide.md`](./guides/belt-width-guide.md) | [https://thebeltindex.com/guides/belt-width-guide/](https://thebeltindex.com/guides/belt-width-guide/) |
+| `guides` | Designer Belt Widths by Brand: Hermès, LV, Gucci, Ferragamo, Montblanc & Chanel | [`guides/designer-belt-widths-by-brand.md`](./guides/designer-belt-widths-by-brand.md) | [https://thebeltindex.com/guides/designer-belt-widths-by-brand/](https://thebeltindex.com/guides/designer-belt-widths-by-brand/) |
 | `guides` | Dress Belts vs. Jeans Belts: Width, Buckle Scale & Trouser Loop Fit | [`guides/dress-belt-vs-jeans-belt.md`](./guides/dress-belt-vs-jeans-belt.md) | [https://thebeltindex.com/guides/dress-belt-vs-jeans-belt/](https://thebeltindex.com/guides/dress-belt-vs-jeans-belt/) |
 | `guides` | How to Check Belt Photos Before You Inquire | [`guides/how-to-check-belt-photos.md`](./guides/how-to-check-belt-photos.md) | [https://thebeltindex.com/guides/how-to-check-belt-photos/](https://thebeltindex.com/guides/how-to-check-belt-photos/) |
 | `guides` | How to Measure a Belt Before You Inquire | [`guides/how-to-measure-a-belt.md`](./guides/how-to-measure-a-belt.md) | [https://thebeltindex.com/guides/how-to-measure-a-belt/](https://thebeltindex.com/guides/how-to-measure-a-belt/) |
