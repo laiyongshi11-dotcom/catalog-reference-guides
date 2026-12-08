@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [GunongTrade](https://gunongtrade.com).
 
 - **Domain**: `gunongtrade.com`
-- **Total Published Notes**: 15
-- **Last Updated (CST)**: `2026-12-09T04:31:57+08:00`
+- **Total Published Notes**: 16
+- **Last Updated (CST)**: `2026-12-09T04:31:59+08:00`
 
 ## Published Reference Notes
 
@@ -25,3 +25,4 @@ Curated reference summaries and comparison notes for [GunongTrade](https://gunon
 | `compare` | Chanel Classic Flap small vs medium: sizes and capacity | [`compare/chanel-classic-flap-small-vs-medium.md`](./compare/chanel-classic-flap-small-vs-medium.md) | [https://gunongtrade.com/compare/chanel-classic-flap-small-vs-medium/](https://gunongtrade.com/compare/chanel-classic-flap-small-vs-medium/) |
 | `compare` | Lady Dior medium vs large: size, capacity and which to carry | [`compare/dior-lady-dior-medium-vs-large.md`](./compare/dior-lady-dior-medium-vs-large.md) | [https://gunongtrade.com/compare/dior-lady-dior-medium-vs-large/](https://gunongtrade.com/compare/dior-lady-dior-medium-vs-large/) |
 | `compare` | Lady Dior Small vs Medium: four-grid vs five-grid size, depth and fit | [`compare/dior-lady-dior-small-vs-medium.md`](./compare/dior-lady-dior-small-vs-medium.md) | [https://gunongtrade.com/compare/dior-lady-dior-small-vs-medium/](https://gunongtrade.com/compare/dior-lady-dior-small-vs-medium/) |
+| `compare` | Gucci Marmont small vs medium: sizes and capacity | [`compare/gucci-marmont-small-vs-medium.md`](./compare/gucci-marmont-small-vs-medium.md) | [https://gunongtrade.com/compare/gucci-marmont-small-vs-medium/](https://gunongtrade.com/compare/gucci-marmont-small-vs-medium/) |
