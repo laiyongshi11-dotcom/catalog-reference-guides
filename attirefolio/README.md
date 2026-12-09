@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [AttireFolio](https://attirefolio.com).
 
 - **Domain**: `attirefolio.com`
-- **Total Published Notes**: 8
-- **Last Updated (CST)**: `2026-12-09T04:33:30+08:00`
+- **Total Published Notes**: 9
+- **Last Updated (CST)**: `2026-12-10T04:33:33+08:00`
 
 ## Published Reference Notes
 
@@ -18,3 +18,4 @@ Curated reference summaries and comparison notes for [AttireFolio](https://attir
 | `guides` | Sweatshirt Fabric & Fit Guide: Spacer-Cotton vs. Loopback & Drop-Shoulder Sizing | [`guides/sweatshirt-fabric-and-drop-shoulder-fit-guide.md`](./guides/sweatshirt-fabric-and-drop-shoulder-fit-guide.md) | [https://attirefolio.com/guides/sweatshirt-fabric-and-drop-shoulder-fit-guide/](https://attirefolio.com/guides/sweatshirt-fabric-and-drop-shoulder-fit-guide/) |
 | `compare` | Burberry Knit-Hood Quilted Longline Down Vest vs Moncler Boed Belted Fur-Trim Short Down Jacket | [`compare/burberry-knit-hood-quilted-down-vest-vs-moncler-boed-belted-fur-hood-down-jacket.md`](./compare/burberry-knit-hood-quilted-down-vest-vs-moncler-boed-belted-fur-hood-down-jacket.md) | [https://attirefolio.com/compare/burberry-knit-hood-quilted-down-vest-vs-moncler-boed-belted-fur-hood-down-jacket/](https://attirefolio.com/compare/burberry-knit-hood-quilted-down-vest-vs-moncler-boed-belted-fur-hood-down-jacket/) |
 | `compare` | Celine Cable-Knit Architectural Patch Sweater vs Burberry Cashmere-Blend Equestrian Knight Crewneck Sweater | [`compare/celine-cable-knit-crewneck-sweater-vs-burberry-knight-cashmere-crewneck-sweater.md`](./compare/celine-cable-knit-crewneck-sweater-vs-burberry-knight-cashmere-crewneck-sweater.md) | [https://attirefolio.com/compare/celine-cable-knit-crewneck-sweater-vs-burberry-knight-cashmere-crewneck-sweater/](https://attirefolio.com/compare/celine-cable-knit-crewneck-sweater-vs-burberry-knight-cashmere-crewneck-sweater/) |
+| `compare` | Chrome Hearts Sleeve-Cross Gothic Pullover Hoodie vs Acne Studios Distressed Henley Logo Sweatshirt | [`compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt.md`](./compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt.md) | [https://attirefolio.com/compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt/](https://attirefolio.com/compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt/) |
