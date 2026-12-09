@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [GunongTrade](https://gunongtrade.com).
 
 - **Domain**: `gunongtrade.com`
-- **Total Published Notes**: 17
-- **Last Updated (CST)**: `2026-12-10T04:32:02+08:00`
+- **Total Published Notes**: 18
+- **Last Updated (CST)**: `2026-12-10T04:32:04+08:00`
 
 ## Published Reference Notes
 
@@ -27,3 +27,4 @@ Curated reference summaries and comparison notes for [GunongTrade](https://gunon
 | `compare` | Lady Dior medium vs large: size, capacity and which to carry | [`compare/dior-lady-dior-medium-vs-large.md`](./compare/dior-lady-dior-medium-vs-large.md) | [https://gunongtrade.com/compare/dior-lady-dior-medium-vs-large/](https://gunongtrade.com/compare/dior-lady-dior-medium-vs-large/) |
 | `compare` | Lady Dior Small vs Medium: four-grid vs five-grid size, depth and fit | [`compare/dior-lady-dior-small-vs-medium.md`](./compare/dior-lady-dior-small-vs-medium.md) | [https://gunongtrade.com/compare/dior-lady-dior-small-vs-medium/](https://gunongtrade.com/compare/dior-lady-dior-small-vs-medium/) |
 | `compare` | Gucci Marmont small vs medium: sizes and capacity | [`compare/gucci-marmont-small-vs-medium.md`](./compare/gucci-marmont-small-vs-medium.md) | [https://gunongtrade.com/compare/gucci-marmont-small-vs-medium/](https://gunongtrade.com/compare/gucci-marmont-small-vs-medium/) |
+| `compare` | Hermès Birkin 25 vs 30: sizes, capacity and which to carry | [`compare/hermes-birkin-25-vs-30.md`](./compare/hermes-birkin-25-vs-30.md) | [https://gunongtrade.com/compare/hermes-birkin-25-vs-30/](https://gunongtrade.com/compare/hermes-birkin-25-vs-30/) |
