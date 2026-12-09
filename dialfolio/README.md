@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [DialFolio](https://dialfolio.com).
 
 - **Domain**: `dialfolio.com`
-- **Total Published Notes**: 16
-- **Last Updated (CST)**: `2026-12-09T04:32:19+08:00`
+- **Total Published Notes**: 17
+- **Last Updated (CST)**: `2026-12-10T04:32:19+08:00`
 
 ## Published Reference Notes
 
@@ -18,6 +18,7 @@ Curated reference summaries and comparison notes for [DialFolio](https://dialfol
 | `guides` | Royal Oak, Nautilus or Overseas: telling three integrated-bracelet designs apart | [`guides/royal-oak-nautilus-or-overseas.md`](./guides/royal-oak-nautilus-or-overseas.md) | [https://dialfolio.com/guides/royal-oak-nautilus-or-overseas/](https://dialfolio.com/guides/royal-oak-nautilus-or-overseas/) |
 | `guides` | Submariner Date or No-Date: what the date window actually changes | [`guides/submariner-date-or-no-date.md`](./guides/submariner-date-or-no-date.md) | [https://dialfolio.com/guides/submariner-date-or-no-date/](https://dialfolio.com/guides/submariner-date-or-no-date/) |
 | `guides` | Watch case size guide: 36 mm vs 40 mm vs 41 mm vs 44 mm | [`guides/watch-case-size-and-lug-to-lug-guide.md`](./guides/watch-case-size-and-lug-to-lug-guide.md) | [https://dialfolio.com/guides/watch-case-size-and-lug-to-lug-guide/](https://dialfolio.com/guides/watch-case-size-and-lug-to-lug-guide/) |
+| `guides` | Watch movement guide: automatic, hand-wound and quartz calibres | [`guides/watch-movement-and-calibre-guide.md`](./guides/watch-movement-and-calibre-guide.md) | [https://dialfolio.com/guides/watch-movement-and-calibre-guide/](https://dialfolio.com/guides/watch-movement-and-calibre-guide/) |
 | `compare` | Audemars Piguet Royal Oak 15500ST vs Vacheron Constantin Overseas 4500V | [`compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v.md`](./compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v.md) | [https://dialfolio.com/compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v/](https://dialfolio.com/compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v/) |
 | `compare` | IWC Ingenieur 40 IW328903 vs Royal Oak 15500ST | [`compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st.md`](./compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st.md) | [https://dialfolio.com/compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st/](https://dialfolio.com/compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st/) |
 | `compare` | Omega Speedmaster Racing 40 vs Tudor Black Bay Chrono 41 | [`compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41.md`](./compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41.md) | [https://dialfolio.com/compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41/](https://dialfolio.com/compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41/) |
