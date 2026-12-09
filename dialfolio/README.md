@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [DialFolio](https://dialfolio.com).
 
 - **Domain**: `dialfolio.com`
-- **Total Published Notes**: 17
-- **Last Updated (CST)**: `2026-12-10T04:32:19+08:00`
+- **Total Published Notes**: 18
+- **Last Updated (CST)**: `2026-12-10T04:32:22+08:00`
 
 ## Published Reference Notes
 
@@ -20,6 +20,7 @@ Curated reference summaries and comparison notes for [DialFolio](https://dialfol
 | `guides` | Watch case size guide: 36 mm vs 40 mm vs 41 mm vs 44 mm | [`guides/watch-case-size-and-lug-to-lug-guide.md`](./guides/watch-case-size-and-lug-to-lug-guide.md) | [https://dialfolio.com/guides/watch-case-size-and-lug-to-lug-guide/](https://dialfolio.com/guides/watch-case-size-and-lug-to-lug-guide/) |
 | `guides` | Watch movement guide: automatic, hand-wound and quartz calibres | [`guides/watch-movement-and-calibre-guide.md`](./guides/watch-movement-and-calibre-guide.md) | [https://dialfolio.com/guides/watch-movement-and-calibre-guide/](https://dialfolio.com/guides/watch-movement-and-calibre-guide/) |
 | `compare` | Audemars Piguet Royal Oak 15500ST vs Vacheron Constantin Overseas 4500V | [`compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v.md`](./compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v.md) | [https://dialfolio.com/compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v/](https://dialfolio.com/compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v/) |
+| `compare` | Cartier Santos Large WSSA0013 vs Tank Américaine WSTA0117 | [`compare/cartier-santos-large-wssa0013-vs-tank-americaine-wsta0117.md`](./compare/cartier-santos-large-wssa0013-vs-tank-americaine-wsta0117.md) | [https://dialfolio.com/compare/cartier-santos-large-wssa0013-vs-tank-americaine-wsta0117/](https://dialfolio.com/compare/cartier-santos-large-wssa0013-vs-tank-americaine-wsta0117/) |
 | `compare` | IWC Ingenieur 40 IW328903 vs Royal Oak 15500ST | [`compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st.md`](./compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st.md) | [https://dialfolio.com/compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st/](https://dialfolio.com/compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st/) |
 | `compare` | Omega Speedmaster Racing 40 vs Tudor Black Bay Chrono 41 | [`compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41.md`](./compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41.md) | [https://dialfolio.com/compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41/](https://dialfolio.com/compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41/) |
 | `compare` | Patek Philippe Nautilus 5726A vs Aquanaut 5168G | [`compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g.md`](./compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g.md) | [https://dialfolio.com/compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g/](https://dialfolio.com/compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g/) |
