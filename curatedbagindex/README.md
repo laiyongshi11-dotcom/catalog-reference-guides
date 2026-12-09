@@ -3,14 +3,15 @@
 Curated reference summaries and comparison notes for [CuratedBagIndex](https://curatedbagindex.com).
 
 - **Domain**: `curatedbagindex.com`
-- **Total Published Notes**: 16
-- **Last Updated (CST)**: `2026-12-09T04:33:05+08:00`
+- **Total Published Notes**: 17
+- **Last Updated (CST)**: `2026-12-10T04:33:04+08:00`
 
 ## Published Reference Notes
 
 | Type | Title | Reference Note | Canonical Source |
 | --- | --- | --- | --- |
 | `guides` | Chanel Flap bag sizes compared: Mini 20 cm, Small 23 cm, Medium 25.5 cm, Maxi 32 cm and XXL | [`guides/chanel-flap-bag-sizes-compared.md`](./guides/chanel-flap-bag-sizes-compared.md) | [https://curatedbagindex.com/guides/chanel-flap-bag-sizes-compared/](https://curatedbagindex.com/guides/chanel-flap-bag-sizes-compared/) |
+| `guides` | Chanel Shopping Tote, Bowling and Bucket bag sizes compared: 19 cm Mini to 57 cm Weekender | [`guides/chanel-tote-bowling-and-bucket-bag-sizes.md`](./guides/chanel-tote-bowling-and-bucket-bag-sizes.md) | [https://curatedbagindex.com/guides/chanel-tote-bowling-and-bucket-bag-sizes/](https://curatedbagindex.com/guides/chanel-tote-bowling-and-bucket-bag-sizes/) |
 | `guides` | Backpack, briefcase and weekender bag sizes compared: 13–16" laptop, commute and cabin carry | [`guides/designer-backpack-briefcase-and-weekender-sizes.md`](./guides/designer-backpack-briefcase-and-weekender-sizes.md) | [https://curatedbagindex.com/guides/designer-backpack-briefcase-and-weekender-sizes/](https://curatedbagindex.com/guides/designer-backpack-briefcase-and-weekender-sizes/) |
 | `guides` | How to check bag photos before asking about a model | [`guides/how-to-check-bag-photos.md`](./guides/how-to-check-bag-photos.md) | [https://curatedbagindex.com/guides/how-to-check-bag-photos/](https://curatedbagindex.com/guides/how-to-check-bag-photos/) |
 | `guides` | How to compare bag sizes before you inquire | [`guides/how-to-compare-bag-sizes.md`](./guides/how-to-compare-bag-sizes.md) | [https://curatedbagindex.com/guides/how-to-compare-bag-sizes/](https://curatedbagindex.com/guides/how-to-compare-bag-sizes/) |
