@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [TheBeltIndex](https://thebeltindex.com).
 
 - **Domain**: `thebeltindex.com`
-- **Total Published Notes**: 19
-- **Last Updated (CST)**: `2026-12-11T04:33:10+08:00`
+- **Total Published Notes**: 20
+- **Last Updated (CST)**: `2026-12-11T04:33:12+08:00`
 
 ## Published Reference Notes
 
@@ -29,3 +29,4 @@ Curated reference summaries and comparison notes for [TheBeltIndex](https://theb
 | `compare` | Hermès Kelly Turnlock Slim 18 mm vs Louis Vuitton LV Bloom Reversible 20 mm | [`compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm.md`](./compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm.md) | [https://thebeltindex.com/compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm/](https://thebeltindex.com/compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm/) |
 | `compare` | Louis Vuitton LV Bloom Reversible 20 mm vs Hermès H Buckle Reversible 24 mm | [`compare/lv-bloom-reversible-20mm-vs-hermes-h-reversible-24mm.md`](./compare/lv-bloom-reversible-20mm-vs-hermes-h-reversible-24mm.md) | [https://thebeltindex.com/compare/lv-bloom-reversible-20mm-vs-hermes-h-reversible-24mm/](https://thebeltindex.com/compare/lv-bloom-reversible-20mm-vs-hermes-h-reversible-24mm/) |
 | `compare` | Louis Vuitton LV Bloom Reversible 20 mm vs Louis Vuitton Shadow Reversible 30 mm | [`compare/lv-bloom-reversible-20mm-vs-lv-shadow-reversible-30mm.md`](./compare/lv-bloom-reversible-20mm-vs-lv-shadow-reversible-30mm.md) | [https://thebeltindex.com/compare/lv-bloom-reversible-20mm-vs-lv-shadow-reversible-30mm/](https://thebeltindex.com/compare/lv-bloom-reversible-20mm-vs-lv-shadow-reversible-30mm/) |
+| `compare` | Louis Vuitton Denim Monogram Initiales Reversible 40 mm vs Gucci Signature Embossed Navy Double G 40 mm | [`compare/lv-denim-monogram-reversible-40mm-vs-gucci-signature-blue-40mm.md`](./compare/lv-denim-monogram-reversible-40mm-vs-gucci-signature-blue-40mm.md) | [https://thebeltindex.com/compare/lv-denim-monogram-reversible-40mm-vs-gucci-signature-blue-40mm/](https://thebeltindex.com/compare/lv-denim-monogram-reversible-40mm-vs-gucci-signature-blue-40mm/) |
