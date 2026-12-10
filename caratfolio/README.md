@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [CaratFolio](https://caratfolio.org).
 
 - **Domain**: `caratfolio.org`
-- **Total Published Notes**: 9
-- **Last Updated (CST)**: `2026-12-10T04:33:43+08:00`
+- **Total Published Notes**: 10
+- **Last Updated (CST)**: `2026-12-11T04:33:29+08:00`
 
 ## Published Reference Notes
 
@@ -19,3 +19,4 @@ Curated reference summaries and comparison notes for [CaratFolio](https://caratf
 | `guides` | Rigid Bangle vs Spring Bracelet vs Chain Bracelet: Wrist Fit & Clasp Guide | [`guides/rigid-bangle-vs-spring-bracelet-vs-chain-guide.md`](./guides/rigid-bangle-vs-spring-bracelet-vs-chain-guide.md) | [https://caratfolio.org/guides/rigid-bangle-vs-spring-bracelet-vs-chain-guide/](https://caratfolio.org/guides/rigid-bangle-vs-spring-bracelet-vs-chain-guide/) |
 | `compare` | Boucheron Plume de Paon Pavé Feather Station Necklace vs Van Cleef & Arpels Vintage Alhambra Grey Mother-of-Pearl Pendant Necklace | [`compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace.md`](./compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace.md) | [https://caratfolio.org/compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace/](https://caratfolio.org/compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace/) |
 | `compare` | Boucheron Quatre White Ceramic Cylindrical Pendant Necklace vs Chaumet Joséphine Aigrette Aquamarine Drop Necklace | [`compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace.md`](./compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace.md) | [https://caratfolio.org/compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace/](https://caratfolio.org/compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace/) |
+| `compare` | Boucheron Serpent Bohème Malachite Drop Necklace vs Cartier Amulette de Cartier Padlock Disc Necklace | [`compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace.md`](./compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace.md) | [https://caratfolio.org/compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace/](https://caratfolio.org/compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace/) |
