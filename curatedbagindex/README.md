@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [CuratedBagIndex](https://curatedbagindex.com).
 
 - **Domain**: `curatedbagindex.com`
-- **Total Published Notes**: 19
-- **Last Updated (CST)**: `2026-12-11T04:32:53+08:00`
+- **Total Published Notes**: 20
+- **Last Updated (CST)**: `2026-12-11T04:32:56+08:00`
 
 ## Published Reference Notes
 
@@ -29,3 +29,4 @@ Curated reference summaries and comparison notes for [CuratedBagIndex](https://c
 | `compare` | Chanel 25 Mini Handbag AS5631 vs Mini Classic Flap | [`compare/chanel-25-mini-as5631-vs-chanel-mini-classic-flap.md`](./compare/chanel-25-mini-as5631-vs-chanel-mini-classic-flap.md) | [https://curatedbagindex.com/compare/chanel-25-mini-as5631-vs-chanel-mini-classic-flap/](https://curatedbagindex.com/compare/chanel-25-mini-as5631-vs-chanel-mini-classic-flap/) |
 | `compare` | Chanel 25 Mini Handbag AS5631 vs Alma BB | [`compare/chanel-25-mini-as5631-vs-lv-alma-bb.md`](./compare/chanel-25-mini-as5631-vs-lv-alma-bb.md) | [https://curatedbagindex.com/compare/chanel-25-mini-as5631-vs-lv-alma-bb/](https://curatedbagindex.com/compare/chanel-25-mini-as5631-vs-lv-alma-bb/) |
 | `compare` | Chanel 25 Small Handbag AS5293 vs Chanel 22 Medium | [`compare/chanel-25-small-as5293-vs-chanel-22-bag-medium.md`](./compare/chanel-25-small-as5293-vs-chanel-22-bag-medium.md) | [https://curatedbagindex.com/compare/chanel-25-small-as5293-vs-chanel-22-bag-medium/](https://curatedbagindex.com/compare/chanel-25-small-as5293-vs-chanel-22-bag-medium/) |
+| `compare` | Chanel 25 Small Handbag AS5293 vs Chanel 25 Mini Handbag AS5631 | [`compare/chanel-25-small-as5293-vs-chanel-25-mini-as5631.md`](./compare/chanel-25-small-as5293-vs-chanel-25-mini-as5631.md) | [https://curatedbagindex.com/compare/chanel-25-small-as5293-vs-chanel-25-mini-as5631/](https://curatedbagindex.com/compare/chanel-25-small-as5293-vs-chanel-25-mini-as5631/) |
