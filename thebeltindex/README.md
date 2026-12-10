@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [TheBeltIndex](https://thebeltindex.com).
 
 - **Domain**: `thebeltindex.com`
-- **Total Published Notes**: 18
-- **Last Updated (CST)**: `2026-12-10T04:33:24+08:00`
+- **Total Published Notes**: 19
+- **Last Updated (CST)**: `2026-12-11T04:33:10+08:00`
 
 ## Published Reference Notes
 
@@ -28,3 +28,4 @@ Curated reference summaries and comparison notes for [TheBeltIndex](https://theb
 | `compare` | Hermès H Buckle Reversible 32 mm vs Louis Vuitton Slender Reversible 35 mm | [`compare/hermes-h-reversible-32mm-vs-lv-slender-reversible-35mm.md`](./compare/hermes-h-reversible-32mm-vs-lv-slender-reversible-35mm.md) | [https://thebeltindex.com/compare/hermes-h-reversible-32mm-vs-lv-slender-reversible-35mm/](https://thebeltindex.com/compare/hermes-h-reversible-32mm-vs-lv-slender-reversible-35mm/) |
 | `compare` | Hermès Kelly Turnlock Slim 18 mm vs Louis Vuitton LV Bloom Reversible 20 mm | [`compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm.md`](./compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm.md) | [https://thebeltindex.com/compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm/](https://thebeltindex.com/compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm/) |
 | `compare` | Louis Vuitton LV Bloom Reversible 20 mm vs Hermès H Buckle Reversible 24 mm | [`compare/lv-bloom-reversible-20mm-vs-hermes-h-reversible-24mm.md`](./compare/lv-bloom-reversible-20mm-vs-hermes-h-reversible-24mm.md) | [https://thebeltindex.com/compare/lv-bloom-reversible-20mm-vs-hermes-h-reversible-24mm/](https://thebeltindex.com/compare/lv-bloom-reversible-20mm-vs-hermes-h-reversible-24mm/) |
+| `compare` | Louis Vuitton LV Bloom Reversible 20 mm vs Louis Vuitton Shadow Reversible 30 mm | [`compare/lv-bloom-reversible-20mm-vs-lv-shadow-reversible-30mm.md`](./compare/lv-bloom-reversible-20mm-vs-lv-shadow-reversible-30mm.md) | [https://thebeltindex.com/compare/lv-bloom-reversible-20mm-vs-lv-shadow-reversible-30mm/](https://thebeltindex.com/compare/lv-bloom-reversible-20mm-vs-lv-shadow-reversible-30mm/) |
