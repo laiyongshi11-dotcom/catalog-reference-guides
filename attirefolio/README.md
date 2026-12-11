@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [AttireFolio](https://attirefolio.com).
 
 - **Domain**: `attirefolio.com`
-- **Total Published Notes**: 10
-- **Last Updated (CST)**: `2026-12-11T04:33:21+08:00`
+- **Total Published Notes**: 11
+- **Last Updated (CST)**: `2026-12-12T04:33:31+08:00`
 
 ## Published Reference Notes
 
@@ -20,3 +20,4 @@ Curated reference summaries and comparison notes for [AttireFolio](https://attir
 | `compare` | Burberry Knit-Hood Quilted Longline Down Vest vs Moncler Boed Belted Fur-Trim Short Down Jacket | [`compare/burberry-knit-hood-quilted-down-vest-vs-moncler-boed-belted-fur-hood-down-jacket.md`](./compare/burberry-knit-hood-quilted-down-vest-vs-moncler-boed-belted-fur-hood-down-jacket.md) | [https://attirefolio.com/compare/burberry-knit-hood-quilted-down-vest-vs-moncler-boed-belted-fur-hood-down-jacket/](https://attirefolio.com/compare/burberry-knit-hood-quilted-down-vest-vs-moncler-boed-belted-fur-hood-down-jacket/) |
 | `compare` | Celine Cable-Knit Architectural Patch Sweater vs Burberry Cashmere-Blend Equestrian Knight Crewneck Sweater | [`compare/celine-cable-knit-crewneck-sweater-vs-burberry-knight-cashmere-crewneck-sweater.md`](./compare/celine-cable-knit-crewneck-sweater-vs-burberry-knight-cashmere-crewneck-sweater.md) | [https://attirefolio.com/compare/celine-cable-knit-crewneck-sweater-vs-burberry-knight-cashmere-crewneck-sweater/](https://attirefolio.com/compare/celine-cable-knit-crewneck-sweater-vs-burberry-knight-cashmere-crewneck-sweater/) |
 | `compare` | Chrome Hearts Sleeve-Cross Gothic Pullover Hoodie vs Acne Studios Distressed Henley Logo Sweatshirt | [`compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt.md`](./compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt.md) | [https://attirefolio.com/compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt/](https://attirefolio.com/compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt/) |
+| `compare` | Dior Belted Hooded Trench Coat vs Tod’s Detachable Two-Piece Twill Trench Coat | [`compare/dior-belted-hooded-trench-coat-vs-tods-detachable-twill-trench-coat.md`](./compare/dior-belted-hooded-trench-coat-vs-tods-detachable-twill-trench-coat.md) | [https://attirefolio.com/compare/dior-belted-hooded-trench-coat-vs-tods-detachable-twill-trench-coat/](https://attirefolio.com/compare/dior-belted-hooded-trench-coat-vs-tods-detachable-twill-trench-coat/) |
