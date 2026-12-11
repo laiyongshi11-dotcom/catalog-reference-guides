@@ -3,13 +3,14 @@
 Curated reference summaries and comparison notes for [CaratFolio](https://caratfolio.org).
 
 - **Domain**: `caratfolio.org`
-- **Total Published Notes**: 10
-- **Last Updated (CST)**: `2026-12-11T04:33:29+08:00`
+- **Total Published Notes**: 11
+- **Last Updated (CST)**: `2026-12-12T04:33:40+08:00`
 
 ## Published Reference Notes
 
 | Type | Title | Reference Note | Canonical Source |
 | --- | --- | --- | --- |
+| `guides` | Choker vs Collarbone Pendant vs Y-Drop vs Sautoir: Necklace Length & Layering Guide | [`guides/choker-vs-pendant-vs-sautoir-necklace-drop-guide.md`](./guides/choker-vs-pendant-vs-sautoir-necklace-drop-guide.md) | [https://caratfolio.org/guides/choker-vs-pendant-vs-sautoir-necklace-drop-guide/](https://caratfolio.org/guides/choker-vs-pendant-vs-sautoir-necklace-drop-guide/) |
 | `guides` | Clasp, Hinge & Stone-Setting Inspection Checklist | [`guides/clasp-and-setting-inspection.md`](./guides/clasp-and-setting-inspection.md) | [https://caratfolio.org/guides/clasp-and-setting-inspection/](https://caratfolio.org/guides/clasp-and-setting-inspection/) |
 | `guides` | Gold-Tone Plating, Enamel & Pavé Stone Care Guide | [`guides/gold-tone-plating-and-stone-care.md`](./guides/gold-tone-plating-and-stone-care.md) | [https://caratfolio.org/guides/gold-tone-plating-and-stone-care/](https://caratfolio.org/guides/gold-tone-plating-and-stone-care/) |
 | `guides` | How to Check Luxury Jewelry Photos Before You Inquire | [`guides/how-to-check-jewelry-photos.md`](./guides/how-to-check-jewelry-photos.md) | [https://caratfolio.org/guides/how-to-check-jewelry-photos/](https://caratfolio.org/guides/how-to-check-jewelry-photos/) |
