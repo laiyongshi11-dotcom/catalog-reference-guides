@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [CuratedBagIndex](https://curatedbagindex.com).
 
 - **Domain**: `curatedbagindex.com`
-- **Total Published Notes**: 20
-- **Last Updated (CST)**: `2026-12-11T04:32:56+08:00`
+- **Total Published Notes**: 21
+- **Last Updated (CST)**: `2026-12-12T04:33:02+08:00`
 
 ## Published Reference Notes
 
@@ -20,6 +20,7 @@ Curated reference summaries and comparison notes for [CuratedBagIndex](https://c
 | `guides` | Louis Vuitton Messenger, Sling, Odéon and Side Trunk bag sizes compared: 15 cm to 44 cm | [`guides/louis-vuitton-messenger-sling-and-side-trunk-sizes.md`](./guides/louis-vuitton-messenger-sling-and-side-trunk-sizes.md) | [https://curatedbagindex.com/guides/louis-vuitton-messenger-sling-and-side-trunk-sizes/](https://curatedbagindex.com/guides/louis-vuitton-messenger-sling-and-side-trunk-sizes/) |
 | `guides` | Louis Vuitton Neverfull Inside Out and everyday tote sizes compared: BB 26.5 cm vs MM 31 cm vs Chanel 25 & 22 | [`guides/louis-vuitton-neverfull-and-everyday-tote-sizes.md`](./guides/louis-vuitton-neverfull-and-everyday-tote-sizes.md) | [https://curatedbagindex.com/guides/louis-vuitton-neverfull-and-everyday-tote-sizes/](https://curatedbagindex.com/guides/louis-vuitton-neverfull-and-everyday-tote-sizes/) |
 | `guides` | Louis Vuitton Speedy and Alma sizes compared: 16 cm Nano to 40 cm P9 and Alma Soft 37 cm | [`guides/louis-vuitton-speedy-and-alma-sizes.md`](./guides/louis-vuitton-speedy-and-alma-sizes.md) | [https://curatedbagindex.com/guides/louis-vuitton-speedy-and-alma-sizes/](https://curatedbagindex.com/guides/louis-vuitton-speedy-and-alma-sizes/) |
+| `guides` | Mini and compact crossbody bag sizes compared: 16 cm to 25 cm (phone & essentials fit) | [`guides/mini-and-compact-crossbody-bag-sizes.md`](./guides/mini-and-compact-crossbody-bag-sizes.md) | [https://curatedbagindex.com/guides/mini-and-compact-crossbody-bag-sizes/](https://curatedbagindex.com/guides/mini-and-compact-crossbody-bag-sizes/) |
 | `compare` | Chanel 22 Medium vs CarryAll East West M2A916 | [`compare/chanel-22-bag-medium-vs-lv-carryall-east-west-m2a916.md`](./compare/chanel-22-bag-medium-vs-lv-carryall-east-west-m2a916.md) | [https://curatedbagindex.com/compare/chanel-22-bag-medium-vs-lv-carryall-east-west-m2a916/](https://curatedbagindex.com/compare/chanel-22-bag-medium-vs-lv-carryall-east-west-m2a916/) |
 | `compare` | Chanel 22 Medium vs Neverfull Inside Out MM | [`compare/chanel-22-bag-medium-vs-lv-neverfull-inside-out-mm.md`](./compare/chanel-22-bag-medium-vs-lv-neverfull-inside-out-mm.md) | [https://curatedbagindex.com/compare/chanel-22-bag-medium-vs-lv-neverfull-inside-out-mm/](https://curatedbagindex.com/compare/chanel-22-bag-medium-vs-lv-neverfull-inside-out-mm/) |
 | `compare` | Chanel 22 Mini Handbag AS3980 vs Chanel 22 Medium | [`compare/chanel-22-mini-as3980-vs-chanel-22-bag-medium.md`](./compare/chanel-22-mini-as3980-vs-chanel-22-bag-medium.md) | [https://curatedbagindex.com/compare/chanel-22-mini-as3980-vs-chanel-22-bag-medium/](https://curatedbagindex.com/compare/chanel-22-mini-as3980-vs-chanel-22-bag-medium/) |
