@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [TheBeltIndex](https://thebeltindex.com).
 
 - **Domain**: `thebeltindex.com`
-- **Total Published Notes**: 20
-- **Last Updated (CST)**: `2026-12-11T04:33:12+08:00`
+- **Total Published Notes**: 21
+- **Last Updated (CST)**: `2026-12-12T04:33:20+08:00`
 
 ## Published Reference Notes
 
@@ -19,6 +19,7 @@ Curated reference summaries and comparison notes for [TheBeltIndex](https://theb
 | `guides` | How to Measure a Belt Before You Inquire | [`guides/how-to-measure-a-belt.md`](./guides/how-to-measure-a-belt.md) | [https://thebeltindex.com/guides/how-to-measure-a-belt/](https://thebeltindex.com/guides/how-to-measure-a-belt/) |
 | `guides` | Ratchet Belts vs. Pin & Plaque Belts: Track Sizing & Buckle Release | [`guides/ratchet-vs-pin-and-plaque-belts.md`](./guides/ratchet-vs-pin-and-plaque-belts.md) | [https://thebeltindex.com/guides/ratchet-vs-pin-and-plaque-belts/](https://thebeltindex.com/guides/ratchet-vs-pin-and-plaque-belts/) |
 | `guides` | Reversible Belts: How Two Strap Faces Work and What to Check | [`guides/reversible-belt-guide.md`](./guides/reversible-belt-guide.md) | [https://thebeltindex.com/guides/reversible-belt-guide/](https://thebeltindex.com/guides/reversible-belt-guide/) |
+| `guides` | Women’s Designer Belt Guide: Widths (15–35 mm) & Waist vs. Hip Sizing | [`guides/womens-belt-widths-and-waist-sizing.md`](./guides/womens-belt-widths-and-waist-sizing.md) | [https://thebeltindex.com/guides/womens-belt-widths-and-waist-sizing/](https://thebeltindex.com/guides/womens-belt-widths-and-waist-sizing/) |
 | `compare` | Chanel Twisted Oval Pin Buckle 30 mm vs Louis Vuitton Shadow Reversible 30 mm | [`compare/chanel-oval-pin-30mm-vs-lv-shadow-reversible-30mm.md`](./compare/chanel-oval-pin-30mm-vs-lv-shadow-reversible-30mm.md) | [https://thebeltindex.com/compare/chanel-oval-pin-30mm-vs-lv-shadow-reversible-30mm/](https://thebeltindex.com/compare/chanel-oval-pin-30mm-vs-lv-shadow-reversible-30mm/) |
 | `compare` | Ferragamo Gancini Reversible 35 mm vs Montblanc Horseshoe Reversible 35 mm | [`compare/ferragamo-gancini-reversible-35mm-vs-montblanc-horseshoe-reversible-35mm.md`](./compare/ferragamo-gancini-reversible-35mm-vs-montblanc-horseshoe-reversible-35mm.md) | [https://thebeltindex.com/compare/ferragamo-gancini-reversible-35mm-vs-montblanc-horseshoe-reversible-35mm/](https://thebeltindex.com/compare/ferragamo-gancini-reversible-35mm-vs-montblanc-horseshoe-reversible-35mm/) |
 | `compare` | Ferragamo Slim Pin Buckle Reversible 25 mm vs Ferragamo Gancini Reversible 35 mm | [`compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm.md`](./compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm.md) | [https://thebeltindex.com/compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm/](https://thebeltindex.com/compare/ferragamo-pin-reversible-25mm-vs-ferragamo-gancini-reversible-35mm/) |
