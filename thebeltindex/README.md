@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [TheBeltIndex](https://thebeltindex.com).
 
 - **Domain**: `thebeltindex.com`
-- **Total Published Notes**: 23
-- **Last Updated (CST)**: `2026-12-14T04:33:19+08:00`
+- **Total Published Notes**: 24
+- **Last Updated (CST)**: `2026-12-14T04:33:22+08:00`
 
 ## Published Reference Notes
 
@@ -33,3 +33,4 @@ Curated reference summaries and comparison notes for [TheBeltIndex](https://theb
 | `compare` | Louis Vuitton Denim Monogram Initiales Reversible 40 mm vs Gucci Signature Embossed Navy Double G 40 mm | [`compare/lv-denim-monogram-reversible-40mm-vs-gucci-signature-blue-40mm.md`](./compare/lv-denim-monogram-reversible-40mm-vs-gucci-signature-blue-40mm.md) | [https://thebeltindex.com/compare/lv-denim-monogram-reversible-40mm-vs-gucci-signature-blue-40mm/](https://thebeltindex.com/compare/lv-denim-monogram-reversible-40mm-vs-gucci-signature-blue-40mm/) |
 | `compare` | Louis Vuitton Initiales Reversible 40 mm vs Gucci Square Double G Reversible 40 mm | [`compare/lv-initiales-reversible-40mm-vs-gucci-double-g-reversible-40mm.md`](./compare/lv-initiales-reversible-40mm-vs-gucci-double-g-reversible-40mm.md) | [https://thebeltindex.com/compare/lv-initiales-reversible-40mm-vs-gucci-double-g-reversible-40mm/](https://thebeltindex.com/compare/lv-initiales-reversible-40mm-vs-gucci-double-g-reversible-40mm/) |
 | `compare` | Louis Vuitton Shadow Reversible 30 mm vs Chanel Crystal CC Reversible 30 mm | [`compare/lv-shadow-reversible-30mm-vs-chanel-cc-reversible-30mm.md`](./compare/lv-shadow-reversible-30mm-vs-chanel-cc-reversible-30mm.md) | [https://thebeltindex.com/compare/lv-shadow-reversible-30mm-vs-chanel-cc-reversible-30mm/](https://thebeltindex.com/compare/lv-shadow-reversible-30mm-vs-chanel-cc-reversible-30mm/) |
+| `compare` | Montblanc Saffiano Squared Pin Reversible 35 mm vs Louis Vuitton Slender Reversible 35 mm | [`compare/montblanc-saffiano-reversible-35mm-vs-lv-slender-reversible-35mm.md`](./compare/montblanc-saffiano-reversible-35mm-vs-lv-slender-reversible-35mm.md) | [https://thebeltindex.com/compare/montblanc-saffiano-reversible-35mm-vs-lv-slender-reversible-35mm/](https://thebeltindex.com/compare/montblanc-saffiano-reversible-35mm-vs-lv-slender-reversible-35mm/) |
