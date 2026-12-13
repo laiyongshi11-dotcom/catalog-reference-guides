@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [CuratedBagIndex](https://curatedbagindex.com).
 
 - **Domain**: `curatedbagindex.com`
-- **Total Published Notes**: 22
-- **Last Updated (CST)**: `2026-12-12T04:33:04+08:00`
+- **Total Published Notes**: 23
+- **Last Updated (CST)**: `2026-12-14T04:33:03+08:00`
 
 ## Published Reference Notes
 
@@ -13,6 +13,7 @@ Curated reference summaries and comparison notes for [CuratedBagIndex](https://c
 | `guides` | Chanel Flap bag sizes compared: Mini 20 cm, Small 23 cm, Medium 25.5 cm, Maxi 32 cm and XXL | [`guides/chanel-flap-bag-sizes-compared.md`](./guides/chanel-flap-bag-sizes-compared.md) | [https://curatedbagindex.com/guides/chanel-flap-bag-sizes-compared/](https://curatedbagindex.com/guides/chanel-flap-bag-sizes-compared/) |
 | `guides` | Chanel Shopping Tote, Bowling and Bucket bag sizes compared: 19 cm Mini to 57 cm Weekender | [`guides/chanel-tote-bowling-and-bucket-bag-sizes.md`](./guides/chanel-tote-bowling-and-bucket-bag-sizes.md) | [https://curatedbagindex.com/guides/chanel-tote-bowling-and-bucket-bag-sizes/](https://curatedbagindex.com/guides/chanel-tote-bowling-and-bucket-bag-sizes/) |
 | `guides` | Backpack, briefcase and weekender bag sizes compared: 13–16" laptop, commute and cabin carry | [`guides/designer-backpack-briefcase-and-weekender-sizes.md`](./guides/designer-backpack-briefcase-and-weekender-sizes.md) | [https://curatedbagindex.com/guides/designer-backpack-briefcase-and-weekender-sizes/](https://curatedbagindex.com/guides/designer-backpack-briefcase-and-weekender-sizes/) |
+| `guides` | Hermès Birkin and Kelly bag sizes compared: 16 cm Doll, 19 cm Mini, 25 cm, 29 cm Shoulder and 35 cm Cargo | [`guides/hermes-birkin-and-kelly-bag-sizes.md`](./guides/hermes-birkin-and-kelly-bag-sizes.md) | [https://curatedbagindex.com/guides/hermes-birkin-and-kelly-bag-sizes/](https://curatedbagindex.com/guides/hermes-birkin-and-kelly-bag-sizes/) |
 | `guides` | How to check bag photos before asking about a model | [`guides/how-to-check-bag-photos.md`](./guides/how-to-check-bag-photos.md) | [https://curatedbagindex.com/guides/how-to-check-bag-photos/](https://curatedbagindex.com/guides/how-to-check-bag-photos/) |
 | `guides` | How to compare bag sizes before you inquire | [`guides/how-to-compare-bag-sizes.md`](./guides/how-to-compare-bag-sizes.md) | [https://curatedbagindex.com/guides/how-to-compare-bag-sizes/](https://curatedbagindex.com/guides/how-to-compare-bag-sizes/) |
 | `guides` | Large tote, hobo and travel bag sizes compared: 30 cm to 46 cm (laptop, tablet & overnight fit) | [`guides/large-tote-hobo-and-travel-bag-sizes.md`](./guides/large-tote-hobo-and-travel-bag-sizes.md) | [https://curatedbagindex.com/guides/large-tote-hobo-and-travel-bag-sizes/](https://curatedbagindex.com/guides/large-tote-hobo-and-travel-bag-sizes/) |
