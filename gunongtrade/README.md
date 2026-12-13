@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [GunongTrade](https://gunongtrade.com).
 
 - **Domain**: `gunongtrade.com`
-- **Total Published Notes**: 22
-- **Last Updated (CST)**: `2026-12-12T04:32:01+08:00`
+- **Total Published Notes**: 23
+- **Last Updated (CST)**: `2026-12-14T04:32:00+08:00`
 
 ## Published Reference Notes
 
@@ -21,6 +21,7 @@ Curated reference summaries and comparison notes for [GunongTrade](https://gunon
 | `guides` | Bag Leather, Lining and Hardware: Which Part Wears Out First | [`guides/bag-leather-lining-hardware-durability.md`](./guides/bag-leather-lining-hardware-durability.md) | [https://gunongtrade.com/guides/bag-leather-lining-hardware-durability/](https://gunongtrade.com/guides/bag-leather-lining-hardware-durability/) |
 | `guides` | How to Choose the Right Bag Size and Shape for Daily Use | [`guides/bag-size-shape-daily-use-guide.md`](./guides/bag-size-shape-daily-use-guide.md) | [https://gunongtrade.com/guides/bag-size-shape-daily-use-guide/](https://gunongtrade.com/guides/bag-size-shape-daily-use-guide/) |
 | `guides` | Bag Straps and Handles: How Material and Drop Affect Comfort and Wear | [`guides/bag-straps-handles-guide.md`](./guides/bag-straps-handles-guide.md) | [https://gunongtrade.com/guides/bag-straps-handles-guide/](https://gunongtrade.com/guides/bag-straps-handles-guide/) |
+| `guides` | Bag catalog guides, organized by the decision you need to make. | [`guides/bags.md`](./guides/bags.md) | [https://gunongtrade.com/guides/bags/](https://gunongtrade.com/guides/bags/) |
 | `compare` | Bottega Veneta Mini Jodie vs Small (Teen): size, handle drop and fit | [`compare/bv-jodie-mini-vs-small.md`](./compare/bv-jodie-mini-vs-small.md) | [https://gunongtrade.com/compare/bv-jodie-mini-vs-small/](https://gunongtrade.com/compare/bv-jodie-mini-vs-small/) |
 | `compare` | Celine Teen vs Classique Triomphe: size, strap drop and fit | [`compare/celine-teen-vs-classique-triomphe.md`](./compare/celine-teen-vs-classique-triomphe.md) | [https://gunongtrade.com/compare/celine-teen-vs-classique-triomphe/](https://gunongtrade.com/compare/celine-teen-vs-classique-triomphe/) |
 | `compare` | Chanel Classic Flap medium vs jumbo: size and capacity | [`compare/chanel-classic-flap-medium-vs-jumbo.md`](./compare/chanel-classic-flap-medium-vs-jumbo.md) | [https://gunongtrade.com/compare/chanel-classic-flap-medium-vs-jumbo/](https://gunongtrade.com/compare/chanel-classic-flap-medium-vs-jumbo/) |
