@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [DialFolio](https://dialfolio.com).
 
 - **Domain**: `dialfolio.com`
-- **Total Published Notes**: 23
-- **Last Updated (CST)**: `2026-12-14T04:32:17+08:00`
+- **Total Published Notes**: 24
+- **Last Updated (CST)**: `2026-12-14T04:32:20+08:00`
 
 ## Published Reference Notes
 
@@ -23,6 +23,7 @@ Curated reference summaries and comparison notes for [DialFolio](https://dialfol
 | `compare` | Audemars Piguet Royal Oak 15500ST vs Vacheron Constantin Overseas 4500V | [`compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v.md`](./compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v.md) | [https://dialfolio.com/compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v/](https://dialfolio.com/compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v/) |
 | `compare` | Cartier Santos Large WSSA0013 vs Tank Américaine WSTA0117 | [`compare/cartier-santos-large-wssa0013-vs-tank-americaine-wsta0117.md`](./compare/cartier-santos-large-wssa0013-vs-tank-americaine-wsta0117.md) | [https://dialfolio.com/compare/cartier-santos-large-wssa0013-vs-tank-americaine-wsta0117/](https://dialfolio.com/compare/cartier-santos-large-wssa0013-vs-tank-americaine-wsta0117/) |
 | `compare` | IWC Ingenieur 40 IW328903 vs Royal Oak 15500ST | [`compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st.md`](./compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st.md) | [https://dialfolio.com/compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st/](https://dialfolio.com/compare/iwc-ingenieur-40-vs-audemars-piguet-royal-oak-15500st/) |
+| `compare` | Omega Seamaster Diver 300M 210.30.42.20.01.001 vs Planet Ocean 600M 217.32.42.21.01.001 | [`compare/omega-seamaster-diver-300m-vs-planet-ocean-600m.md`](./compare/omega-seamaster-diver-300m-vs-planet-ocean-600m.md) | [https://dialfolio.com/compare/omega-seamaster-diver-300m-vs-planet-ocean-600m/](https://dialfolio.com/compare/omega-seamaster-diver-300m-vs-planet-ocean-600m/) |
 | `compare` | Omega Speedmaster Racing 40 vs Tudor Black Bay Chrono 41 | [`compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41.md`](./compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41.md) | [https://dialfolio.com/compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41/](https://dialfolio.com/compare/omega-speedmaster-racing-40-vs-tudor-black-bay-chrono-41/) |
 | `compare` | Patek Philippe Nautilus 5726A vs Aquanaut 5168G | [`compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g.md`](./compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g.md) | [https://dialfolio.com/compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g/](https://dialfolio.com/compare/patek-philippe-nautilus-5726a-vs-aquanaut-5168g/) |
 | `compare` | Rolex Datejust 36 126234 vs Datejust 41 126334 | [`compare/rolex-datejust-36-126234-vs-datejust-41-126334.md`](./compare/rolex-datejust-36-126234-vs-datejust-41-126334.md) | [https://dialfolio.com/compare/rolex-datejust-36-126234-vs-datejust-41-126334/](https://dialfolio.com/compare/rolex-datejust-36-126234-vs-datejust-41-126334/) |
