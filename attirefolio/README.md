@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [AttireFolio](https://attirefolio.com).
 
 - **Domain**: `attirefolio.com`
-- **Total Published Notes**: 11
-- **Last Updated (CST)**: `2026-12-12T04:33:31+08:00`
+- **Total Published Notes**: 12
+- **Last Updated (CST)**: `2026-12-14T04:33:30+08:00`
 
 ## Published Reference Notes
 
@@ -17,6 +17,7 @@ Curated reference summaries and comparison notes for [AttireFolio](https://attir
 | `guides` | Knitwear & Cardigan Fit Guide: V-Neck vs. Cropped Mock-Neck | [`guides/knitwear-and-cardigan-fit-guide.md`](./guides/knitwear-and-cardigan-fit-guide.md) | [https://attirefolio.com/guides/knitwear-and-cardigan-fit-guide/](https://attirefolio.com/guides/knitwear-and-cardigan-fit-guide/) |
 | `guides` | Outerwear Layering & Silhouette Guide: Down, Trench & Shearling | [`guides/outerwear-layering-and-silhouette-guide.md`](./guides/outerwear-layering-and-silhouette-guide.md) | [https://attirefolio.com/guides/outerwear-layering-and-silhouette-guide/](https://attirefolio.com/guides/outerwear-layering-and-silhouette-guide/) |
 | `guides` | Sweatshirt Fabric & Fit Guide: Spacer-Cotton vs. Loopback & Drop-Shoulder Sizing | [`guides/sweatshirt-fabric-and-drop-shoulder-fit-guide.md`](./guides/sweatshirt-fabric-and-drop-shoulder-fit-guide.md) | [https://attirefolio.com/guides/sweatshirt-fabric-and-drop-shoulder-fit-guide/](https://attirefolio.com/guides/sweatshirt-fabric-and-drop-shoulder-fit-guide/) |
+| `guides` | Women’s Bouclé Tweed, Belted Blazer & Wool Cardigan Fit Guide (FR/IT 36–40) | [`guides/tweed-boucle-and-knit-cardigan-fit-guide.md`](./guides/tweed-boucle-and-knit-cardigan-fit-guide.md) | [https://attirefolio.com/guides/tweed-boucle-and-knit-cardigan-fit-guide/](https://attirefolio.com/guides/tweed-boucle-and-knit-cardigan-fit-guide/) |
 | `compare` | Burberry Knit-Hood Quilted Longline Down Vest vs Moncler Boed Belted Fur-Trim Short Down Jacket | [`compare/burberry-knit-hood-quilted-down-vest-vs-moncler-boed-belted-fur-hood-down-jacket.md`](./compare/burberry-knit-hood-quilted-down-vest-vs-moncler-boed-belted-fur-hood-down-jacket.md) | [https://attirefolio.com/compare/burberry-knit-hood-quilted-down-vest-vs-moncler-boed-belted-fur-hood-down-jacket/](https://attirefolio.com/compare/burberry-knit-hood-quilted-down-vest-vs-moncler-boed-belted-fur-hood-down-jacket/) |
 | `compare` | Celine Cable-Knit Architectural Patch Sweater vs Burberry Cashmere-Blend Equestrian Knight Crewneck Sweater | [`compare/celine-cable-knit-crewneck-sweater-vs-burberry-knight-cashmere-crewneck-sweater.md`](./compare/celine-cable-knit-crewneck-sweater-vs-burberry-knight-cashmere-crewneck-sweater.md) | [https://attirefolio.com/compare/celine-cable-knit-crewneck-sweater-vs-burberry-knight-cashmere-crewneck-sweater/](https://attirefolio.com/compare/celine-cable-knit-crewneck-sweater-vs-burberry-knight-cashmere-crewneck-sweater/) |
 | `compare` | Chrome Hearts Sleeve-Cross Gothic Pullover Hoodie vs Acne Studios Distressed Henley Logo Sweatshirt | [`compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt.md`](./compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt.md) | [https://attirefolio.com/compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt/](https://attirefolio.com/compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt/) |
