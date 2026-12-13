@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [GunongTrade](https://gunongtrade.com).
 
 - **Domain**: `gunongtrade.com`
-- **Total Published Notes**: 23
-- **Last Updated (CST)**: `2026-12-14T04:32:00+08:00`
+- **Total Published Notes**: 24
+- **Last Updated (CST)**: `2026-12-14T04:32:03+08:00`
 
 ## Published Reference Notes
 
@@ -33,3 +33,4 @@ Curated reference summaries and comparison notes for [GunongTrade](https://gunon
 | `compare` | Gucci Marmont small vs medium: sizes and capacity | [`compare/gucci-marmont-small-vs-medium.md`](./compare/gucci-marmont-small-vs-medium.md) | [https://gunongtrade.com/compare/gucci-marmont-small-vs-medium/](https://gunongtrade.com/compare/gucci-marmont-small-vs-medium/) |
 | `compare` | Hermès Birkin 25 vs 30: sizes, capacity and which to carry | [`compare/hermes-birkin-25-vs-30.md`](./compare/hermes-birkin-25-vs-30.md) | [https://gunongtrade.com/compare/hermes-birkin-25-vs-30/](https://gunongtrade.com/compare/hermes-birkin-25-vs-30/) |
 | `compare` | Hermès Birkin 30 vs 35: which size carries your day | [`compare/hermes-birkin-30-vs-35.md`](./compare/hermes-birkin-30-vs-35.md) | [https://gunongtrade.com/compare/hermes-birkin-30-vs-35/](https://gunongtrade.com/compare/hermes-birkin-30-vs-35/) |
+| `compare` | Hermès Mini Kelly (Kelly 20 II) vs Kelly 25: size, strap drop and fit | [`compare/hermes-kelly-20-vs-25.md`](./compare/hermes-kelly-20-vs-25.md) | [https://gunongtrade.com/compare/hermes-kelly-20-vs-25/](https://gunongtrade.com/compare/hermes-kelly-20-vs-25/) |
