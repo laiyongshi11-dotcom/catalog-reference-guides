@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [CaratFolio](https://caratfolio.org).
 
 - **Domain**: `caratfolio.org`
-- **Total Published Notes**: 11
-- **Last Updated (CST)**: `2026-12-12T04:33:40+08:00`
+- **Total Published Notes**: 12
+- **Last Updated (CST)**: `2026-12-14T04:33:39+08:00`
 
 ## Published Reference Notes
 
@@ -21,3 +21,4 @@ Curated reference summaries and comparison notes for [CaratFolio](https://caratf
 | `compare` | Boucheron Plume de Paon Pavé Feather Station Necklace vs Van Cleef & Arpels Vintage Alhambra Grey Mother-of-Pearl Pendant Necklace | [`compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace.md`](./compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace.md) | [https://caratfolio.org/compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace/](https://caratfolio.org/compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace/) |
 | `compare` | Boucheron Quatre White Ceramic Cylindrical Pendant Necklace vs Chaumet Joséphine Aigrette Aquamarine Drop Necklace | [`compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace.md`](./compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace.md) | [https://caratfolio.org/compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace/](https://caratfolio.org/compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace/) |
 | `compare` | Boucheron Serpent Bohème Malachite Drop Necklace vs Cartier Amulette de Cartier Padlock Disc Necklace | [`compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace.md`](./compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace.md) | [https://caratfolio.org/compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace/](https://caratfolio.org/compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace/) |
+| `compare` | Bvlgari Multi-Stone Turquoise & Carnelian Inlaid Band Ring vs Gucci Twin-Stripe Black & Navy Enamel Silver Band Ring | [`compare/bvlgari-mosaic-inlay-band-ring-vs-gucci-twin-stripe-enamel-band-ring.md`](./compare/bvlgari-mosaic-inlay-band-ring-vs-gucci-twin-stripe-enamel-band-ring.md) | [https://caratfolio.org/compare/bvlgari-mosaic-inlay-band-ring-vs-gucci-twin-stripe-enamel-band-ring/](https://caratfolio.org/compare/bvlgari-mosaic-inlay-band-ring-vs-gucci-twin-stripe-enamel-band-ring/) |
