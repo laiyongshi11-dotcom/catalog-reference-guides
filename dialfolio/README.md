@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [DialFolio](https://dialfolio.com).
 
 - **Domain**: `dialfolio.com`
-- **Total Published Notes**: 22
-- **Last Updated (CST)**: `2026-12-12T04:32:18+08:00`
+- **Total Published Notes**: 23
+- **Last Updated (CST)**: `2026-12-14T04:32:17+08:00`
 
 ## Published Reference Notes
 
@@ -17,6 +17,7 @@ Curated reference summaries and comparison notes for [DialFolio](https://dialfol
 | `guides` | How to read a watch listing without being misled | [`guides/reading-a-watch-listing.md`](./guides/reading-a-watch-listing.md) | [https://dialfolio.com/guides/reading-a-watch-listing/](https://dialfolio.com/guides/reading-a-watch-listing/) |
 | `guides` | Royal Oak, Nautilus or Overseas: telling three integrated-bracelet designs apart | [`guides/royal-oak-nautilus-or-overseas.md`](./guides/royal-oak-nautilus-or-overseas.md) | [https://dialfolio.com/guides/royal-oak-nautilus-or-overseas/](https://dialfolio.com/guides/royal-oak-nautilus-or-overseas/) |
 | `guides` | Submariner Date or No-Date: what the date window actually changes | [`guides/submariner-date-or-no-date.md`](./guides/submariner-date-or-no-date.md) | [https://dialfolio.com/guides/submariner-date-or-no-date/](https://dialfolio.com/guides/submariner-date-or-no-date/) |
+| `guides` | Watch bezel types and scales guide: dive, GMT, tachymeter, fluted and slide-rule | [`guides/watch-bezel-types-and-scales-guide.md`](./guides/watch-bezel-types-and-scales-guide.md) | [https://dialfolio.com/guides/watch-bezel-types-and-scales-guide/](https://dialfolio.com/guides/watch-bezel-types-and-scales-guide/) |
 | `guides` | Watch case size guide: 36 mm vs 40 mm vs 41 mm vs 44 mm | [`guides/watch-case-size-and-lug-to-lug-guide.md`](./guides/watch-case-size-and-lug-to-lug-guide.md) | [https://dialfolio.com/guides/watch-case-size-and-lug-to-lug-guide/](https://dialfolio.com/guides/watch-case-size-and-lug-to-lug-guide/) |
 | `guides` | Watch movement guide: automatic, hand-wound and quartz calibres | [`guides/watch-movement-and-calibre-guide.md`](./guides/watch-movement-and-calibre-guide.md) | [https://dialfolio.com/guides/watch-movement-and-calibre-guide/](https://dialfolio.com/guides/watch-movement-and-calibre-guide/) |
 | `compare` | Audemars Piguet Royal Oak 15500ST vs Vacheron Constantin Overseas 4500V | [`compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v.md`](./compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v.md) | [https://dialfolio.com/compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v/](https://dialfolio.com/compare/audemars-piguet-royal-oak-15500st-vs-vacheron-overseas-4500v/) |
