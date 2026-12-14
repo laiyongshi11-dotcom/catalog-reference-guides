@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [TheBeltIndex](https://thebeltindex.com).
 
 - **Domain**: `thebeltindex.com`
-- **Total Published Notes**: 25
-- **Last Updated (CST)**: `2026-12-15T04:32:30+08:00`
+- **Total Published Notes**: 26
+- **Last Updated (CST)**: `2026-12-15T04:32:32+08:00`
 
 ## Published Reference Notes
 
@@ -35,3 +35,4 @@ Curated reference summaries and comparison notes for [TheBeltIndex](https://theb
 | `compare` | Louis Vuitton Shadow Reversible 30 mm vs Chanel Crystal CC Reversible 30 mm | [`compare/lv-shadow-reversible-30mm-vs-chanel-cc-reversible-30mm.md`](./compare/lv-shadow-reversible-30mm-vs-chanel-cc-reversible-30mm.md) | [https://thebeltindex.com/compare/lv-shadow-reversible-30mm-vs-chanel-cc-reversible-30mm/](https://thebeltindex.com/compare/lv-shadow-reversible-30mm-vs-chanel-cc-reversible-30mm/) |
 | `compare` | Montblanc Saffiano Squared Pin Reversible 35 mm vs Louis Vuitton Slender Reversible 35 mm | [`compare/montblanc-saffiano-reversible-35mm-vs-lv-slender-reversible-35mm.md`](./compare/montblanc-saffiano-reversible-35mm-vs-lv-slender-reversible-35mm.md) | [https://thebeltindex.com/compare/montblanc-saffiano-reversible-35mm-vs-lv-slender-reversible-35mm/](https://thebeltindex.com/compare/montblanc-saffiano-reversible-35mm-vs-lv-slender-reversible-35mm/) |
 | `brands` | The Chanel Belt Index | [`brands/chanel.md`](./brands/chanel.md) | [https://thebeltindex.com/brands/chanel/](https://thebeltindex.com/brands/chanel/) |
+| `brands` | The Ferragamo Belt Index | [`brands/ferragamo.md`](./brands/ferragamo.md) | [https://thebeltindex.com/brands/ferragamo/](https://thebeltindex.com/brands/ferragamo/) |
