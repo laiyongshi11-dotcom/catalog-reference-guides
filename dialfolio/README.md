@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [DialFolio](https://dialfolio.com).
 
 - **Domain**: `dialfolio.com`
-- **Total Published Notes**: 24
-- **Last Updated (CST)**: `2026-12-14T04:32:20+08:00`
+- **Total Published Notes**: 25
+- **Last Updated (CST)**: `2026-12-15T04:31:27+08:00`
 
 ## Published Reference Notes
 
@@ -33,4 +33,5 @@ Curated reference summaries and comparison notes for [DialFolio](https://dialfol
 | `compare` | Rolex GMT-Master II 126710BLNR vs 126710BLRO | [`compare/rolex-gmt-master-ii-126710blnr-vs-126710blro.md`](./compare/rolex-gmt-master-ii-126710blnr-vs-126710blro.md) | [https://dialfolio.com/compare/rolex-gmt-master-ii-126710blnr-vs-126710blro/](https://dialfolio.com/compare/rolex-gmt-master-ii-126710blnr-vs-126710blro/) |
 | `compare` | Rolex GMT-Master II 126710BLRO vs Tudor Black Bay GMT 79830RB | [`compare/rolex-gmt-master-ii-126710blro-vs-tudor-black-bay-gmt.md`](./compare/rolex-gmt-master-ii-126710blro-vs-tudor-black-bay-gmt.md) | [https://dialfolio.com/compare/rolex-gmt-master-ii-126710blro-vs-tudor-black-bay-gmt/](https://dialfolio.com/compare/rolex-gmt-master-ii-126710blro-vs-tudor-black-bay-gmt/) |
 | `compare` | Rolex Submariner 124060 No-Date vs 126610LN Date | [`compare/rolex-submariner-124060-no-date-vs-126610ln.md`](./compare/rolex-submariner-124060-no-date-vs-126610ln.md) | [https://dialfolio.com/compare/rolex-submariner-124060-no-date-vs-126610ln/](https://dialfolio.com/compare/rolex-submariner-124060-no-date-vs-126610ln/) |
+| `compare` | Rolex Submariner Date 126610LN Black vs 126610LV Green Bezel | [`compare/rolex-submariner-126610ln-vs-126610lv-green.md`](./compare/rolex-submariner-126610ln-vs-126610lv-green.md) | [https://dialfolio.com/compare/rolex-submariner-126610ln-vs-126610lv-green/](https://dialfolio.com/compare/rolex-submariner-126610ln-vs-126610lv-green/) |
 | `compare` | Rolex Submariner 126610LN vs Omega Seamaster Diver 300M | [`compare/rolex-submariner-126610ln-vs-omega-seamaster-diver-300m.md`](./compare/rolex-submariner-126610ln-vs-omega-seamaster-diver-300m.md) | [https://dialfolio.com/compare/rolex-submariner-126610ln-vs-omega-seamaster-diver-300m/](https://dialfolio.com/compare/rolex-submariner-126610ln-vs-omega-seamaster-diver-300m/) |
