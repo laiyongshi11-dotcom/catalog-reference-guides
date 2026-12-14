@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [CaratFolio](https://caratfolio.org).
 
 - **Domain**: `caratfolio.org`
-- **Total Published Notes**: 12
-- **Last Updated (CST)**: `2026-12-14T04:33:39+08:00`
+- **Total Published Notes**: 13
+- **Last Updated (CST)**: `2026-12-15T04:32:50+08:00`
 
 ## Published Reference Notes
 
@@ -22,3 +22,4 @@ Curated reference summaries and comparison notes for [CaratFolio](https://caratf
 | `compare` | Boucheron Quatre White Ceramic Cylindrical Pendant Necklace vs Chaumet Joséphine Aigrette Aquamarine Drop Necklace | [`compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace.md`](./compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace.md) | [https://caratfolio.org/compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace/](https://caratfolio.org/compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace/) |
 | `compare` | Boucheron Serpent Bohème Malachite Drop Necklace vs Cartier Amulette de Cartier Padlock Disc Necklace | [`compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace.md`](./compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace.md) | [https://caratfolio.org/compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace/](https://caratfolio.org/compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace/) |
 | `compare` | Bvlgari Multi-Stone Turquoise & Carnelian Inlaid Band Ring vs Gucci Twin-Stripe Black & Navy Enamel Silver Band Ring | [`compare/bvlgari-mosaic-inlay-band-ring-vs-gucci-twin-stripe-enamel-band-ring.md`](./compare/bvlgari-mosaic-inlay-band-ring-vs-gucci-twin-stripe-enamel-band-ring.md) | [https://caratfolio.org/compare/bvlgari-mosaic-inlay-band-ring-vs-gucci-twin-stripe-enamel-band-ring/](https://caratfolio.org/compare/bvlgari-mosaic-inlay-band-ring-vs-gucci-twin-stripe-enamel-band-ring/) |
+| `compare` | Bvlgari Parentesi Full-Pavé Hinged Architectural Oval Bangle vs Hermès Clic H Printed Enamel Narrow Hinged Bangle | [`compare/bvlgari-parentesi-pave-oval-bangle-vs-hermes-clic-h-printed-enamel-bangle.md`](./compare/bvlgari-parentesi-pave-oval-bangle-vs-hermes-clic-h-printed-enamel-bangle.md) | [https://caratfolio.org/compare/bvlgari-parentesi-pave-oval-bangle-vs-hermes-clic-h-printed-enamel-bangle/](https://caratfolio.org/compare/bvlgari-parentesi-pave-oval-bangle-vs-hermes-clic-h-printed-enamel-bangle/) |
