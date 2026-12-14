@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [CuratedBagIndex](https://curatedbagindex.com).
 
 - **Domain**: `curatedbagindex.com`
-- **Total Published Notes**: 25
-- **Last Updated (CST)**: `2026-12-15T04:32:12+08:00`
+- **Total Published Notes**: 26
+- **Last Updated (CST)**: `2026-12-15T04:32:15+08:00`
 
 ## Published Reference Notes
 
@@ -35,3 +35,4 @@ Curated reference summaries and comparison notes for [CuratedBagIndex](https://c
 | `compare` | Chanel 25 Small Handbag AS5293 vs Chanel 25 Mini Handbag AS5631 | [`compare/chanel-25-small-as5293-vs-chanel-25-mini-as5631.md`](./compare/chanel-25-small-as5293-vs-chanel-25-mini-as5631.md) | [https://curatedbagindex.com/compare/chanel-25-small-as5293-vs-chanel-25-mini-as5631/](https://curatedbagindex.com/compare/chanel-25-small-as5293-vs-chanel-25-mini-as5631/) |
 | `compare` | Chanel 25 Small Handbag AS5293 vs Speedy Soft 30 | [`compare/chanel-25-small-as5293-vs-lv-speedy-soft-30.md`](./compare/chanel-25-small-as5293-vs-lv-speedy-soft-30.md) | [https://curatedbagindex.com/compare/chanel-25-small-as5293-vs-lv-speedy-soft-30/](https://curatedbagindex.com/compare/chanel-25-small-as5293-vs-lv-speedy-soft-30/) |
 | `compare` | 25A Métiers d'Art Suede Tote 5634 vs Caviar Flap-Pocket Tote 6483 | [`compare/chanel-25a-suede-tote-5634-vs-chanel-caviar-tote-6483.md`](./compare/chanel-25a-suede-tote-5634-vs-chanel-caviar-tote-6483.md) | [https://curatedbagindex.com/compare/chanel-25a-suede-tote-5634-vs-chanel-caviar-tote-6483/](https://curatedbagindex.com/compare/chanel-25a-suede-tote-5634-vs-chanel-caviar-tote-6483/) |
+| `compare` | 25A Métiers d'Art Suede Tote 5634 vs Croc-Embossed Flap Tote 6233 | [`compare/chanel-25a-suede-tote-5634-vs-chanel-croc-tote-6233.md`](./compare/chanel-25a-suede-tote-5634-vs-chanel-croc-tote-6233.md) | [https://curatedbagindex.com/compare/chanel-25a-suede-tote-5634-vs-chanel-croc-tote-6233/](https://curatedbagindex.com/compare/chanel-25a-suede-tote-5634-vs-chanel-croc-tote-6233/) |
