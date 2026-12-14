@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [CuratedBagIndex](https://curatedbagindex.com).
 
 - **Domain**: `curatedbagindex.com`
-- **Total Published Notes**: 24
-- **Last Updated (CST)**: `2026-12-14T04:33:05+08:00`
+- **Total Published Notes**: 25
+- **Last Updated (CST)**: `2026-12-15T04:32:12+08:00`
 
 ## Published Reference Notes
 
@@ -17,6 +17,7 @@ Curated reference summaries and comparison notes for [CuratedBagIndex](https://c
 | `guides` | How to check bag photos before asking about a model | [`guides/how-to-check-bag-photos.md`](./guides/how-to-check-bag-photos.md) | [https://curatedbagindex.com/guides/how-to-check-bag-photos/](https://curatedbagindex.com/guides/how-to-check-bag-photos/) |
 | `guides` | How to compare bag sizes before you inquire | [`guides/how-to-compare-bag-sizes.md`](./guides/how-to-compare-bag-sizes.md) | [https://curatedbagindex.com/guides/how-to-compare-bag-sizes/](https://curatedbagindex.com/guides/how-to-compare-bag-sizes/) |
 | `guides` | Large tote, hobo and travel bag sizes compared: 30 cm to 46 cm (laptop, tablet & overnight fit) | [`guides/large-tote-hobo-and-travel-bag-sizes.md`](./guides/large-tote-hobo-and-travel-bag-sizes.md) | [https://curatedbagindex.com/guides/large-tote-hobo-and-travel-bag-sizes/](https://curatedbagindex.com/guides/large-tote-hobo-and-travel-bag-sizes/) |
+| `guides` | Louis Vuitton Capucines, CarryAll and Hobo bag sizes compared: 20 cm Mini to 45 cm Travel | [`guides/louis-vuitton-capucines-carryall-and-hobo-sizes.md`](./guides/louis-vuitton-capucines-carryall-and-hobo-sizes.md) | [https://curatedbagindex.com/guides/louis-vuitton-capucines-carryall-and-hobo-sizes/](https://curatedbagindex.com/guides/louis-vuitton-capucines-carryall-and-hobo-sizes/) |
 | `guides` | Louis Vuitton Keepall Bandoulière and cabin travel bag sizes: 25, 35, 45 and 50 cm compared | [`guides/louis-vuitton-keepall-and-cabin-duffle-sizes.md`](./guides/louis-vuitton-keepall-and-cabin-duffle-sizes.md) | [https://curatedbagindex.com/guides/louis-vuitton-keepall-and-cabin-duffle-sizes/](https://curatedbagindex.com/guides/louis-vuitton-keepall-and-cabin-duffle-sizes/) |
 | `guides` | Louis Vuitton Messenger, Sling, Odéon and Side Trunk bag sizes compared: 15 cm to 44 cm | [`guides/louis-vuitton-messenger-sling-and-side-trunk-sizes.md`](./guides/louis-vuitton-messenger-sling-and-side-trunk-sizes.md) | [https://curatedbagindex.com/guides/louis-vuitton-messenger-sling-and-side-trunk-sizes/](https://curatedbagindex.com/guides/louis-vuitton-messenger-sling-and-side-trunk-sizes/) |
 | `guides` | Louis Vuitton Neverfull Inside Out and everyday tote sizes compared: BB 26.5 cm vs MM 31 cm vs Chanel 25 & 22 | [`guides/louis-vuitton-neverfull-and-everyday-tote-sizes.md`](./guides/louis-vuitton-neverfull-and-everyday-tote-sizes.md) | [https://curatedbagindex.com/guides/louis-vuitton-neverfull-and-everyday-tote-sizes/](https://curatedbagindex.com/guides/louis-vuitton-neverfull-and-everyday-tote-sizes/) |
