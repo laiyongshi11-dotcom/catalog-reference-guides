@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [TheBeltIndex](https://thebeltindex.com).
 
 - **Domain**: `thebeltindex.com`
-- **Total Published Notes**: 26
-- **Last Updated (CST)**: `2026-12-15T04:32:32+08:00`
+- **Total Published Notes**: 27
+- **Last Updated (CST)**: `2026-12-16T04:32:40+08:00`
 
 ## Published Reference Notes
 
@@ -17,6 +17,7 @@ Curated reference summaries and comparison notes for [TheBeltIndex](https://theb
 | `guides` | Dress Belts vs. Jeans Belts: Width, Buckle Scale & Trouser Loop Fit | [`guides/dress-belt-vs-jeans-belt.md`](./guides/dress-belt-vs-jeans-belt.md) | [https://thebeltindex.com/guides/dress-belt-vs-jeans-belt/](https://thebeltindex.com/guides/dress-belt-vs-jeans-belt/) |
 | `guides` | How to Check Belt Photos Before You Inquire | [`guides/how-to-check-belt-photos.md`](./guides/how-to-check-belt-photos.md) | [https://thebeltindex.com/guides/how-to-check-belt-photos/](https://thebeltindex.com/guides/how-to-check-belt-photos/) |
 | `guides` | How to Measure a Belt Before You Inquire | [`guides/how-to-measure-a-belt.md`](./guides/how-to-measure-a-belt.md) | [https://thebeltindex.com/guides/how-to-measure-a-belt/](https://thebeltindex.com/guides/how-to-measure-a-belt/) |
+| `guides` | Men’s Designer Belt Guide: Widths (32–40 mm), Trouser Loops & Sizing | [`guides/mens-belt-widths-and-sizing.md`](./guides/mens-belt-widths-and-sizing.md) | [https://thebeltindex.com/guides/mens-belt-widths-and-sizing/](https://thebeltindex.com/guides/mens-belt-widths-and-sizing/) |
 | `guides` | Ratchet Belts vs. Pin & Plaque Belts: Track Sizing & Buckle Release | [`guides/ratchet-vs-pin-and-plaque-belts.md`](./guides/ratchet-vs-pin-and-plaque-belts.md) | [https://thebeltindex.com/guides/ratchet-vs-pin-and-plaque-belts/](https://thebeltindex.com/guides/ratchet-vs-pin-and-plaque-belts/) |
 | `guides` | Reversible Belts: How Two Strap Faces Work and What to Check | [`guides/reversible-belt-guide.md`](./guides/reversible-belt-guide.md) | [https://thebeltindex.com/guides/reversible-belt-guide/](https://thebeltindex.com/guides/reversible-belt-guide/) |
 | `guides` | Women’s Designer Belt Guide: Widths (15–35 mm) & Waist vs. Hip Sizing | [`guides/womens-belt-widths-and-waist-sizing.md`](./guides/womens-belt-widths-and-waist-sizing.md) | [https://thebeltindex.com/guides/womens-belt-widths-and-waist-sizing/](https://thebeltindex.com/guides/womens-belt-widths-and-waist-sizing/) |
