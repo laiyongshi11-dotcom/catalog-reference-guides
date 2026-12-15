@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [TheBeltIndex](https://thebeltindex.com).
 
 - **Domain**: `thebeltindex.com`
-- **Total Published Notes**: 27
-- **Last Updated (CST)**: `2026-12-16T04:32:40+08:00`
+- **Total Published Notes**: 28
+- **Last Updated (CST)**: `2026-12-16T04:32:43+08:00`
 
 ## Published Reference Notes
 
@@ -28,6 +28,7 @@ Curated reference summaries and comparison notes for [TheBeltIndex](https://theb
 | `compare` | Hermès Open-Outline H Reversible 25 mm vs Ferragamo Slim Pin Buckle Reversible 25 mm | [`compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm.md`](./compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm.md) | [https://thebeltindex.com/compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm/](https://thebeltindex.com/compare/hermes-h-reversible-25mm-vs-ferragamo-pin-reversible-25mm/) |
 | `compare` | Hermès H Buckle Reversible 32 mm vs Hermès H Buckle Reversible 38 mm | [`compare/hermes-h-reversible-32mm-vs-hermes-h-reversible-38mm.md`](./compare/hermes-h-reversible-32mm-vs-hermes-h-reversible-38mm.md) | [https://thebeltindex.com/compare/hermes-h-reversible-32mm-vs-hermes-h-reversible-38mm/](https://thebeltindex.com/compare/hermes-h-reversible-32mm-vs-hermes-h-reversible-38mm/) |
 | `compare` | Hermès H Buckle Reversible 32 mm vs Louis Vuitton Slender Reversible 35 mm | [`compare/hermes-h-reversible-32mm-vs-lv-slender-reversible-35mm.md`](./compare/hermes-h-reversible-32mm-vs-lv-slender-reversible-35mm.md) | [https://thebeltindex.com/compare/hermes-h-reversible-32mm-vs-lv-slender-reversible-35mm/](https://thebeltindex.com/compare/hermes-h-reversible-32mm-vs-lv-slender-reversible-35mm/) |
+| `compare` | Hermès H Buckle Reversible 38 mm vs Louis Vuitton Initiales Reversible 40 mm | [`compare/hermes-h-reversible-38mm-vs-lv-initiales-reversible-40mm.md`](./compare/hermes-h-reversible-38mm-vs-lv-initiales-reversible-40mm.md) | [https://thebeltindex.com/compare/hermes-h-reversible-38mm-vs-lv-initiales-reversible-40mm/](https://thebeltindex.com/compare/hermes-h-reversible-38mm-vs-lv-initiales-reversible-40mm/) |
 | `compare` | Hermès Kelly Turnlock Slim 18 mm vs Louis Vuitton LV Bloom Reversible 20 mm | [`compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm.md`](./compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm.md) | [https://thebeltindex.com/compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm/](https://thebeltindex.com/compare/hermes-kelly-lock-18mm-vs-lv-bloom-reversible-20mm/) |
 | `compare` | Louis Vuitton LV Bloom Reversible 20 mm vs Hermès H Buckle Reversible 24 mm | [`compare/lv-bloom-reversible-20mm-vs-hermes-h-reversible-24mm.md`](./compare/lv-bloom-reversible-20mm-vs-hermes-h-reversible-24mm.md) | [https://thebeltindex.com/compare/lv-bloom-reversible-20mm-vs-hermes-h-reversible-24mm/](https://thebeltindex.com/compare/lv-bloom-reversible-20mm-vs-hermes-h-reversible-24mm/) |
 | `compare` | Louis Vuitton LV Bloom Reversible 20 mm vs Louis Vuitton Shadow Reversible 30 mm | [`compare/lv-bloom-reversible-20mm-vs-lv-shadow-reversible-30mm.md`](./compare/lv-bloom-reversible-20mm-vs-lv-shadow-reversible-30mm.md) | [https://thebeltindex.com/compare/lv-bloom-reversible-20mm-vs-lv-shadow-reversible-30mm/](https://thebeltindex.com/compare/lv-bloom-reversible-20mm-vs-lv-shadow-reversible-30mm/) |
