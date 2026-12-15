@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [CaratFolio](https://caratfolio.org).
 
 - **Domain**: `caratfolio.org`
-- **Total Published Notes**: 13
-- **Last Updated (CST)**: `2026-12-15T04:32:50+08:00`
+- **Total Published Notes**: 14
+- **Last Updated (CST)**: `2026-12-16T04:33:12+08:00`
 
 ## Published Reference Notes
 
@@ -18,6 +18,7 @@ Curated reference summaries and comparison notes for [CaratFolio](https://caratf
 | `guides` | Necklace Chain Length & Layering Guide: 40, 42, 45 or 50 cm? | [`guides/necklace-chain-length-guide.md`](./guides/necklace-chain-length-guide.md) | [https://caratfolio.org/guides/necklace-chain-length-guide/](https://caratfolio.org/guides/necklace-chain-length-guide/) |
 | `guides` | Open-Cuff Ring vs Wide Band vs Multi-Band Stack Ring: EU/US Fit & Inner Diameter Guide | [`guides/open-ring-vs-wide-band-vs-stacked-ring-sizing-guide.md`](./guides/open-ring-vs-wide-band-vs-stacked-ring-sizing-guide.md) | [https://caratfolio.org/guides/open-ring-vs-wide-band-vs-stacked-ring-sizing-guide/](https://caratfolio.org/guides/open-ring-vs-wide-band-vs-stacked-ring-sizing-guide/) |
 | `guides` | Rigid Bangle vs Spring Bracelet vs Chain Bracelet: Wrist Fit & Clasp Guide | [`guides/rigid-bangle-vs-spring-bracelet-vs-chain-guide.md`](./guides/rigid-bangle-vs-spring-bracelet-vs-chain-guide.md) | [https://caratfolio.org/guides/rigid-bangle-vs-spring-bracelet-vs-chain-guide/](https://caratfolio.org/guides/rigid-bangle-vs-spring-bracelet-vs-chain-guide/) |
+| `guides` | Mother-of-Pearl, Carnelian & Malachite vs Enamel & Pavé: Hardness & Care Guide | [`guides/stone-inlay-vs-enamel-vs-pave-jewelry-guide.md`](./guides/stone-inlay-vs-enamel-vs-pave-jewelry-guide.md) | [https://caratfolio.org/guides/stone-inlay-vs-enamel-vs-pave-jewelry-guide/](https://caratfolio.org/guides/stone-inlay-vs-enamel-vs-pave-jewelry-guide/) |
 | `compare` | Boucheron Plume de Paon Pavé Feather Station Necklace vs Van Cleef & Arpels Vintage Alhambra Grey Mother-of-Pearl Pendant Necklace | [`compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace.md`](./compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace.md) | [https://caratfolio.org/compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace/](https://caratfolio.org/compare/boucheron-plume-de-paon-feather-necklace-vs-van-cleef-alhambra-grey-mother-of-pearl-necklace/) |
 | `compare` | Boucheron Quatre White Ceramic Cylindrical Pendant Necklace vs Chaumet Joséphine Aigrette Aquamarine Drop Necklace | [`compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace.md`](./compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace.md) | [https://caratfolio.org/compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace/](https://caratfolio.org/compare/boucheron-quatre-white-ceramic-necklace-vs-chaumet-josephine-aigrette-drop-necklace/) |
 | `compare` | Boucheron Serpent Bohème Malachite Drop Necklace vs Cartier Amulette de Cartier Padlock Disc Necklace | [`compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace.md`](./compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace.md) | [https://caratfolio.org/compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace/](https://caratfolio.org/compare/boucheron-serpent-boheme-malachite-necklace-vs-cartier-amulette-de-cartier-necklace/) |
