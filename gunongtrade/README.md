@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [GunongTrade](https://gunongtrade.com).
 
 - **Domain**: `gunongtrade.com`
-- **Total Published Notes**: 27
-- **Last Updated (CST)**: `2026-12-16T04:31:18+08:00`
+- **Total Published Notes**: 28
+- **Last Updated (CST)**: `2026-12-16T04:31:21+08:00`
 
 ## Published Reference Notes
 
@@ -31,6 +31,7 @@ Curated reference summaries and comparison notes for [GunongTrade](https://gunon
 | `compare` | Chanel Classic Flap Mini vs Small: dimensions, chain drop and carry | [`compare/chanel-classic-flap-mini-vs-small.md`](./compare/chanel-classic-flap-mini-vs-small.md) | [https://gunongtrade.com/compare/chanel-classic-flap-mini-vs-small/](https://gunongtrade.com/compare/chanel-classic-flap-mini-vs-small/) |
 | `compare` | Chanel Classic Flap small vs medium: sizes and capacity | [`compare/chanel-classic-flap-small-vs-medium.md`](./compare/chanel-classic-flap-small-vs-medium.md) | [https://gunongtrade.com/compare/chanel-classic-flap-small-vs-medium/](https://gunongtrade.com/compare/chanel-classic-flap-small-vs-medium/) |
 | `compare` | Lady Dior medium vs large: size, capacity and which to carry | [`compare/dior-lady-dior-medium-vs-large.md`](./compare/dior-lady-dior-medium-vs-large.md) | [https://gunongtrade.com/compare/dior-lady-dior-medium-vs-large/](https://gunongtrade.com/compare/dior-lady-dior-medium-vs-large/) |
+| `compare` | Lady Dior Mini vs Small: three-grid vs four-grid size, phone fit and carry | [`compare/dior-lady-dior-mini-vs-small.md`](./compare/dior-lady-dior-mini-vs-small.md) | [https://gunongtrade.com/compare/dior-lady-dior-mini-vs-small/](https://gunongtrade.com/compare/dior-lady-dior-mini-vs-small/) |
 | `compare` | Lady Dior Small vs Medium: four-grid vs five-grid size, depth and fit | [`compare/dior-lady-dior-small-vs-medium.md`](./compare/dior-lady-dior-small-vs-medium.md) | [https://gunongtrade.com/compare/dior-lady-dior-small-vs-medium/](https://gunongtrade.com/compare/dior-lady-dior-small-vs-medium/) |
 | `compare` | Gucci Marmont Mini vs Small: dimensions, sliding chain and daily carry | [`compare/gucci-marmont-mini-vs-small.md`](./compare/gucci-marmont-mini-vs-small.md) | [https://gunongtrade.com/compare/gucci-marmont-mini-vs-small/](https://gunongtrade.com/compare/gucci-marmont-mini-vs-small/) |
 | `compare` | Gucci Marmont small vs medium: sizes and capacity | [`compare/gucci-marmont-small-vs-medium.md`](./compare/gucci-marmont-small-vs-medium.md) | [https://gunongtrade.com/compare/gucci-marmont-small-vs-medium/](https://gunongtrade.com/compare/gucci-marmont-small-vs-medium/) |
