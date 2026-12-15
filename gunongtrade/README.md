@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [GunongTrade](https://gunongtrade.com).
 
 - **Domain**: `gunongtrade.com`
-- **Total Published Notes**: 26
-- **Last Updated (CST)**: `2026-12-15T04:31:13+08:00`
+- **Total Published Notes**: 27
+- **Last Updated (CST)**: `2026-12-16T04:31:18+08:00`
 
 ## Published Reference Notes
 
@@ -23,6 +23,7 @@ Curated reference summaries and comparison notes for [GunongTrade](https://gunon
 | `guides` | Bag Straps and Handles: How Material and Drop Affect Comfort and Wear | [`guides/bag-straps-handles-guide.md`](./guides/bag-straps-handles-guide.md) | [https://gunongtrade.com/guides/bag-straps-handles-guide/](https://gunongtrade.com/guides/bag-straps-handles-guide/) |
 | `guides` | Bag catalog guides, organized by the decision you need to make. | [`guides/bags.md`](./guides/bags.md) | [https://gunongtrade.com/guides/bags/](https://gunongtrade.com/guides/bags/) |
 | `guides` | Balenciaga Boot Sizing: Where the House Says Size Down, Where It Says Size Up, and the Shaft Numbers That Settle the Rest | [`guides/balenciaga-boots-size-guide.md`](./guides/balenciaga-boots-size-guide.md) | [https://gunongtrade.com/guides/balenciaga-boots-size-guide/](https://gunongtrade.com/guides/balenciaga-boots-size-guide/) |
+| `guides` | Balenciaga City Bag Size Guide: Mini, Small, Medium & Large | [`guides/balenciaga-city-bag-size-guide.md`](./guides/balenciaga-city-bag-size-guide.md) | [https://gunongtrade.com/guides/balenciaga-city-bag-size-guide/](https://gunongtrade.com/guides/balenciaga-city-bag-size-guide/) |
 | `compare` | Balenciaga City Small vs Medium: size, gusset depth, strap drop and fit | [`compare/balenciaga-city-small-vs-medium.md`](./compare/balenciaga-city-small-vs-medium.md) | [https://gunongtrade.com/compare/balenciaga-city-small-vs-medium/](https://gunongtrade.com/compare/balenciaga-city-small-vs-medium/) |
 | `compare` | Bottega Veneta Mini Jodie vs Small (Teen): size, handle drop and fit | [`compare/bv-jodie-mini-vs-small.md`](./compare/bv-jodie-mini-vs-small.md) | [https://gunongtrade.com/compare/bv-jodie-mini-vs-small/](https://gunongtrade.com/compare/bv-jodie-mini-vs-small/) |
 | `compare` | Celine Teen vs Classique Triomphe: size, strap drop and fit | [`compare/celine-teen-vs-classique-triomphe.md`](./compare/celine-teen-vs-classique-triomphe.md) | [https://gunongtrade.com/compare/celine-teen-vs-classique-triomphe/](https://gunongtrade.com/compare/celine-teen-vs-classique-triomphe/) |
