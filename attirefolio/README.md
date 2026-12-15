@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [AttireFolio](https://attirefolio.com).
 
 - **Domain**: `attirefolio.com`
-- **Total Published Notes**: 14
-- **Last Updated (CST)**: `2026-12-16T04:32:56+08:00`
+- **Total Published Notes**: 15
+- **Last Updated (CST)**: `2026-12-16T04:32:59+08:00`
 
 ## Published Reference Notes
 
@@ -24,3 +24,4 @@ Curated reference summaries and comparison notes for [AttireFolio](https://attir
 | `compare` | Chrome Hearts Sleeve-Cross Gothic Pullover Hoodie vs Acne Studios Distressed Henley Logo Sweatshirt | [`compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt.md`](./compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt.md) | [https://attirefolio.com/compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt/](https://attirefolio.com/compare/chrome-hearts-sleeve-cross-hoodie-vs-acne-studios-distressed-henley-sweatshirt/) |
 | `compare` | Dior Belted Hooded Trench Coat vs Tod’s Detachable Two-Piece Twill Trench Coat | [`compare/dior-belted-hooded-trench-coat-vs-tods-detachable-twill-trench-coat.md`](./compare/dior-belted-hooded-trench-coat-vs-tods-detachable-twill-trench-coat.md) | [https://attirefolio.com/compare/dior-belted-hooded-trench-coat-vs-tods-detachable-twill-trench-coat/](https://attirefolio.com/compare/dior-belted-hooded-trench-coat-vs-tods-detachable-twill-trench-coat/) |
 | `compare` | Gucci Cartoon Cat Crewneck Sweatshirt vs Gucci Contrast Web Knit Cardigan | [`compare/gucci-cartoon-crewneck-sweatshirt-vs-gucci-contrast-web-knit-cardigan.md`](./compare/gucci-cartoon-crewneck-sweatshirt-vs-gucci-contrast-web-knit-cardigan.md) | [https://attirefolio.com/compare/gucci-cartoon-crewneck-sweatshirt-vs-gucci-contrast-web-knit-cardigan/](https://attirefolio.com/compare/gucci-cartoon-crewneck-sweatshirt-vs-gucci-contrast-web-knit-cardigan/) |
+| `compare` | Gucci Contrast Web Knit Cardigan vs Burberry Argyle Two-Way Zip Knit Cardigan | [`compare/gucci-contrast-web-knit-cardigan-vs-burberry-argyle-zip-knit-cardigan.md`](./compare/gucci-contrast-web-knit-cardigan-vs-burberry-argyle-zip-knit-cardigan.md) | [https://attirefolio.com/compare/gucci-contrast-web-knit-cardigan-vs-burberry-argyle-zip-knit-cardigan/](https://attirefolio.com/compare/gucci-contrast-web-knit-cardigan-vs-burberry-argyle-zip-knit-cardigan/) |
