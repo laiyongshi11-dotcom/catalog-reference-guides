@@ -3,8 +3,8 @@
 Curated reference summaries and comparison notes for [DialFolio](https://dialfolio.com).
 
 - **Domain**: `dialfolio.com`
-- **Total Published Notes**: 27
-- **Last Updated (CST)**: `2026-12-16T04:31:35+08:00`
+- **Total Published Notes**: 28
+- **Last Updated (CST)**: `2026-12-16T04:31:38+08:00`
 
 ## Published Reference Notes
 
@@ -37,3 +37,4 @@ Curated reference summaries and comparison notes for [DialFolio](https://dialfol
 | `compare` | Rolex Submariner 126610LN vs Omega Seamaster Diver 300M | [`compare/rolex-submariner-126610ln-vs-omega-seamaster-diver-300m.md`](./compare/rolex-submariner-126610ln-vs-omega-seamaster-diver-300m.md) | [https://dialfolio.com/compare/rolex-submariner-126610ln-vs-omega-seamaster-diver-300m/](https://dialfolio.com/compare/rolex-submariner-126610ln-vs-omega-seamaster-diver-300m/) |
 | `series` | Oyster Perpetual Air-King | [`series/air-king.md`](./series/air-king.md) | [https://dialfolio.com/series/air-king/](https://dialfolio.com/series/air-king/) |
 | `series` | Seamaster Aqua Terra | [`series/aqua-terra.md`](./series/aqua-terra.md) | [https://dialfolio.com/series/aqua-terra/](https://dialfolio.com/series/aqua-terra/) |
+| `series` | Aquanaut series | [`series/aquanaut.md`](./series/aquanaut.md) | [https://dialfolio.com/series/aquanaut/](https://dialfolio.com/series/aquanaut/) |
